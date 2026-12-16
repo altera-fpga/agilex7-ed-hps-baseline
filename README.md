@@ -28,10 +28,10 @@ This is applicable to all designs.
 ## Advanced feature
 This is only applicable if the feature is enabled.
 - Partial Reconfiguration (PR)
-- HPS Serial Gigabit Media Independent Interface (SGMII) with HPS EMAC and Triple-Speed Ethernet Intel FPGA IP (PHY)
+- HPS Serial Gigabit Media Independent Interface (SGMII) with HPS EMAC and Triple-Speed Ethernet Altera FPGA IP (PHY)
 
 ## Dependency
-* Altera Quartus Prime 26.3
+* Altera Quartus Prime 26.3.1
 * Supported Altera Development Kit
   - Agilex 7 FPGA F-Series Transceiver-SoC Development Kit DK-SI-AGF014EB
   - Agilex 7 FPGA F-Series Development Kit - 2F Tile Crypto DK-DEV-AGF023FA
@@ -45,13 +45,13 @@ This is only applicable if the feature is enabled.
 
 Several tools are required to be in the path.
 
-* Altera Quartus Prime 26.3
+* Altera Quartus Prime 26.3.1
 * Python 3.11.5 (only required when using command line to build)
 
 ### Example Setup for Altera Quartus Prime tools
 This is recommended, when using command line to build.
 ```bash
-export QUARTUS_ROOTDIR=~/alteraFPGA_pro/26.3/quartus
+export QUARTUS_ROOTDIR=~/alteraFPGA_pro/26.3.1/quartus
 ```
 Note: Adapt the path above to where Quartus Prime is installed.
 
@@ -107,7 +107,7 @@ Refer to the individual README for details of each design.
 
 * [dk-si-agf014eb-oobe/sgmii](dk-si-agf014eb-oobe/sgmii/README.md) :
   HPS SGMII System Example Design for the F-Series Transceiver-SoC Development Kit with HPS OOBE daughter card.
-  This design enables SGMII with HPS EMAC and Triple-Speed Ethernet Intel FPGA IP.
+  This design enables SGMII with HPS EMAC and Triple-Speed Ethernet Altera FPGA IP.
 
 Platform index: [dk-si-agf014eb-nand](dk-si-agf014eb-nand/README.md)
 

@@ -91,7 +91,7 @@ module ghrd_agilex_top (
 
     assign system_reset_n = fpga_reset_n & src_reset_n & ~h2f_reset & ~ninit_done;
 
-    altera_reset_synchronizer #(
+    reset_synchronizer #(
         .ASYNC_RESET(1),
         .DEPTH      (2)
     ) sys_rst_inst (

@@ -14,7 +14,7 @@ set_time_format -unit ns -decimal_places 3
 # 100MHz board input clock
 create_clock -name MAIN_CLOCK -period 10 [get_ports fpga_clk_100]
 
-set_false_path -no_synchronizer -to [get_registers {sys_rst_inst|altera_reset_synchronizer_int_chain[1]}]
+set_false_path -no_synchronizer -to [get_registers {sys_rst_inst|reset_synchronizer_int_chain[1]}]
 
 # sourcing JTAG related SDC
 source ./jtag.sdc

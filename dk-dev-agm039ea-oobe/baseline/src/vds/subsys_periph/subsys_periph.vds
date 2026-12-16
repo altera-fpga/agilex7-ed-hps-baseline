@@ -14,13 +14,13 @@ Altera and sold by Altera or its authorized distributors.-->
   <ipxact:vendor>Altera Corporation</ipxact:vendor>
   <ipxact:library>subsys_periph</ipxact:library>
   <ipxact:name>subsys_periph</ipxact:name>
-  <ipxact:version>26.3</ipxact:version>
+  <ipxact:version>26.3.1</ipxact:version>
   <ipxact:componentInstances></ipxact:componentInstances>
   <ipxact:vendorExtensions>
     <altera:catalog_card_info>
       <altera:name>$${FILENAME}</altera:name>
       <altera:displayName>$${FILENAME}</altera:displayName>
-      <altera:version>26.3.0</altera:version>
+      <altera:version>26.3.1</altera:version>
       <altera:description></altera:description>
       <altera:tags></altera:tags>
       <altera:categories>Systems</altera:categories>

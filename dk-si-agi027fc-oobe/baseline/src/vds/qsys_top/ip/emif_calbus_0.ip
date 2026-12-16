@@ -10,18 +10,18 @@ the Altera FPGA IP License Agreement, or other applicable license
 agreement, including, without limitation, that your use is for
 the sole purpose of programming logic devices manufactured by
 Altera and sold by Altera or its authorized distributors.-->
-<ipxact:component xmlns:altera="http://www.altera.com/XMLSchema/IPXact2014/extensions" xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014">
-  <ipxact:vendor>Altera Corporation</ipxact:vendor>
+<ipxact:component xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014" xmlns:altera="http://www.altera.com/XMLSchema/IPXact2014/extensions">
+  <ipxact:vendor>Altera</ipxact:vendor>
   <ipxact:library>emif_calbus_0</ipxact:library>
   <ipxact:name>altera_emif_cal_inst</ipxact:name>
-  <ipxact:version>2.8.0</ipxact:version>
+  <ipxact:version>2.8.1</ipxact:version>
   <ipxact:busInterfaces>
     <ipxact:busInterface>
       <ipxact:name>emif_calbus_0</ipxact:name>
-      <ipxact:busType vendor="intel" library="intel" name="conduit" version="26.3"></ipxact:busType>
+      <ipxact:busType vendor="altera" library="altera" name="conduit" version="26.3"></ipxact:busType>
       <ipxact:abstractionTypes>
         <ipxact:abstractionType>
-          <ipxact:abstractionRef vendor="intel" library="intel" name="conduit" version="26.3"></ipxact:abstractionRef>
+          <ipxact:abstractionRef vendor="altera" library="altera" name="conduit" version="26.3"></ipxact:abstractionRef>
           <ipxact:portMaps>
             <ipxact:portMap>
               <ipxact:logicalPort>
@@ -95,10 +95,10 @@ Altera and sold by Altera or its authorized distributors.-->
     </ipxact:busInterface>
     <ipxact:busInterface>
       <ipxact:name>emif_calbus_clk</ipxact:name>
-      <ipxact:busType vendor="intel" library="intel" name="clock" version="26.3"></ipxact:busType>
+      <ipxact:busType vendor="altera" library="altera" name="clock" version="26.3"></ipxact:busType>
       <ipxact:abstractionTypes>
         <ipxact:abstractionType>
-          <ipxact:abstractionRef vendor="intel" library="intel" name="clock" version="26.3"></ipxact:abstractionRef>
+          <ipxact:abstractionRef vendor="altera" library="altera" name="clock" version="26.3"></ipxact:abstractionRef>
           <ipxact:portMaps>
             <ipxact:portMap>
               <ipxact:logicalPort>
@@ -275,10 +275,10 @@ Altera and sold by Altera or its authorized distributors.-->
   </ipxact:model>
   <ipxact:vendorExtensions>
     <altera:entity_info>
-      <ipxact:vendor>Altera Corporation</ipxact:vendor>
+      <ipxact:vendor>Altera</ipxact:vendor>
       <ipxact:library>emif_calbus_0</ipxact:library>
       <ipxact:name>altera_emif_cal</ipxact:name>
-      <ipxact:version>2.8.0</ipxact:version>
+      <ipxact:version>2.8.1</ipxact:version>
     </altera:entity_info>
     <altera:altera_module_parameters>
       <ipxact:parameters>
@@ -406,6 +406,11 @@ Altera and sold by Altera or its authorized distributors.-->
    }
    element altera_emif_cal_inst
    {
+      datum _originalVersion
+      {
+         value = "2.8.0";
+         type = "String";
+      }
       datum _sortIndex
       {
          value = "0";
@@ -605,7 +610,7 @@ Altera and sold by Altera or its authorized distributors.-->
     </altera:altera_interface_boundary>
     <ipxact:components>
       <ipxact:component>
-        <ipxact:vendor>Intel Corporation</ipxact:vendor>
+        <ipxact:vendor>Altera Corporation</ipxact:vendor>
         <ipxact:library>addressAndMemoryMap</ipxact:library>
         <ipxact:name>addressAndMemoryMap</ipxact:name>
         <ipxact:version>1.0</ipxact:version>

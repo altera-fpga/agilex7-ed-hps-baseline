@@ -28,7 +28,7 @@ Refer to the <a href="https://altera-fpga.github.io/latest/embedded-designs/agil
 ## Project Details
 
 - **Family**: Agilex 7
-- **Quartus Version**: 26.3
+- **Quartus Version**: 26.3.1
 - **Development Kit**: Agilex 7 FPGA F-Series Development Kit (2x F-Tile) (AGF023) DK-DEV-AGF023FA
 - **Device Part**: AGFD023R24C2E1VC
 - **Category**: HPS

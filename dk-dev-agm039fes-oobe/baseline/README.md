@@ -28,7 +28,7 @@ Refer to the <a href="https://altera-fpga.github.io/latest/embedded-designs/agil
 ## Project Details
 
 - **Family**: Agilex 7
-- **Quartus Version**: 26.3
+- **Quartus Version**: 26.3.1
 - **Development Kit**: Agilex 7 FPGA M-Series Development Kit - HBM2e Edition 3x F-Tile and 1x R-Tile DK-DEV-AGM039FES
 - **Device Part**: AGMF039R47A1E2VR0
 - **Category**: HPS
