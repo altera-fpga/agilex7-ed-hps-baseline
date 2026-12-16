@@ -10,17 +10,17 @@ the Altera FPGA IP License Agreement, or other applicable license
 agreement, including, without limitation, that your use is for
 the sole purpose of programming logic devices manufactured by
 Altera and sold by Altera or its authorized distributors.-->
-<ipxact:design xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014" xmlns:altera="http://www.altera.com/XMLSchema/IPXact2014/extensions">
+<ipxact:design xmlns:altera="http://www.altera.com/XMLSchema/IPXact2014/extensions" xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014">
   <ipxact:vendor>Altera Corporation</ipxact:vendor>
   <ipxact:library>qsys_top</ipxact:library>
   <ipxact:name>qsys_top</ipxact:name>
-  <ipxact:version>26.3</ipxact:version>
+  <ipxact:version>26.3.1</ipxact:version>
   <ipxact:componentInstances></ipxact:componentInstances>
   <ipxact:vendorExtensions>
     <altera:catalog_card_info>
       <altera:name>$${FILENAME}</altera:name>
       <altera:displayName>$${FILENAME}</altera:displayName>
-      <altera:version>26.3.0</altera:version>
+      <altera:version>26.3.1</altera:version>
       <altera:description></altera:description>
       <altera:tags></altera:tags>
       <altera:categories>Systems</altera:categories>
@@ -7208,8 +7208,9 @@ Altera and sold by Altera or its authorized distributors.-->
     &lt;/boundary&gt;
     &lt;originalModuleInfo&gt;
         &lt;className&gt;subsys_hbm&lt;/className&gt;
-        &lt;version&gt;26.3.0&lt;/version&gt;
+        &lt;version&gt;26.3.1&lt;/version&gt;
         &lt;displayName&gt;subsys_hbm&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -8115,8 +8116,9 @@ Altera and sold by Altera or its authorized distributors.-->
     &lt;/boundary&gt;
     &lt;originalModuleInfo&gt;
         &lt;className&gt;subsys_jtg_mst&lt;/className&gt;
-        &lt;version&gt;26.3.0&lt;/version&gt;
+        &lt;version&gt;26.3.1&lt;/version&gt;
         &lt;displayName&gt;subsys_jtg_mst&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -10475,8 +10477,9 @@ Altera and sold by Altera or its authorized distributors.-->
     &lt;/boundary&gt;
     &lt;originalModuleInfo&gt;
         &lt;className&gt;subsys_periph&lt;/className&gt;
-        &lt;version&gt;26.3.0&lt;/version&gt;
+        &lt;version&gt;26.3.1&lt;/version&gt;
         &lt;displayName&gt;subsys_periph&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -12628,15 +12631,15 @@ Altera and sold by Altera or its authorized distributors.-->
         <ipxact:busInterfaces>
           <ipxact:busInterface>
             <ipxact:name>fpga_m2ocm_pb.s0</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="avalon" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>ocm.axi_s1</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>agilex_hps.h2f_axi_master</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="agilex_hps.h2f_axi_master">
                 <ipxact:baseAddress>0x4000_0000</ipxact:baseAddress>
@@ -12645,19 +12648,19 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>ocm.axi_s1</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>sysid.control_slave</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="avalon" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>periph.pb_cpu_0_s0</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="avalon" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>agilex_hps.h2f_lw_axi_master</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="agilex_hps.h2f_lw_axi_master">
                 <ipxact:baseAddress>0x0001_0000</ipxact:baseAddress>
@@ -12666,23 +12669,23 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm.hbm_fp_0_t_ch2_u0_hps_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="hps_axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="hps_axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm.hbm_fp_0_t_ch2_u1_hps_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="hps_axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="hps_axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm.hbm_fp_0_t_ch3_u0_hps_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="hps_axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="hps_axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm.hbm_fp_0_t_ch3_u1_hps_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="hps_axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="hps_axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>agilex_hps.mpfe_iniu_0_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="hps_axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="hps_axi4noc" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="agilex_hps.mpfe_iniu_0_axi4noc">
                 <ipxact:baseAddress>0x0000</ipxact:baseAddress>
@@ -12691,11 +12694,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>ocm.axi_s1</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>fpga_m2ocm_pb.m0</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="avalon" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="fpga_m2ocm_pb.m0">
                 <ipxact:baseAddress>0x0001_0000</ipxact:baseAddress>
@@ -12704,23 +12707,23 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>sysid.control_slave</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="avalon" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>periph.pb_cpu_0_s0</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="avalon" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>fpga_m2ocm_pb.s0</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="avalon" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>ocm.axi_s1</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>jtg_mst.fpga_m_master</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="avalon" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="jtg_mst.fpga_m_master">
                 <ipxact:baseAddress>0x0000_0000</ipxact:baseAddress>
@@ -12729,11 +12732,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>agilex_hps.f2h_axi_slave</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>jtg_mst.hps_m_master</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="avalon" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="jtg_mst.hps_m_master">
                 <ipxact:baseAddress>0x0000_0000</ipxact:baseAddress>

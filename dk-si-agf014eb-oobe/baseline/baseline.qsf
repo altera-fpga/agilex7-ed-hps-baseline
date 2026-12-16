@@ -26,7 +26,7 @@
 # Quartus version assignments
 set_global_assignment -name ORIGINAL_QUARTUS_VERSION 26.3.0
 set_global_assignment -name PROJECT_CREATION_TIME_DATE "01:03:31  JUNE 07, 2026"
-set_global_assignment -name LAST_QUARTUS_VERSION "26.3.0 Pro Edition"
+set_global_assignment -name LAST_QUARTUS_VERSION "26.3.1 Pro Edition"
 
 # Device properties
 set_global_assignment -name FAMILY "Agilex 7"
@@ -39,7 +39,7 @@ set_global_assignment -name TOP_LEVEL_ENTITY ghrd_agilex_top
 # Put all reports into the output_files directory
 set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
 # Include custom IP in IP search path
-set_global_assignment -name IP_SEARCH_PATHS "intel_custom_ip/**/*;custom_ip/**/*"
+set_global_assignment -name IP_SEARCH_PATHS "custom_ip/**/*"
 # Convert timing failures to errors
 set_global_assignment -name PROMOTE_WARNING_TO_ERROR 332148
 set_global_assignment -name PROMOTE_WARNING_TO_ERROR 12677
@@ -73,7 +73,6 @@ set_global_assignment -name HPS_INITIALIZATION "HPS FIRST"
 set_global_assignment -name DEVICE_INITIALIZATION_CLOCK OSC_CLK_1_125MHZ
 set_global_assignment -name STRATIXV_CONFIGURATION_SCHEME "ACTIVE SERIAL X4"
 set_global_assignment -name HPS_DAP_SPLIT_MODE "SDM PINS"
-set_global_assignment -name INI_VARS "ASM_ENABLE_ADVANCED_DEVICES=ON;"
 set_global_assignment -name VID_OPERATION_MODE "PMBUS MASTER"
 set_global_assignment -name USE_PWRMGT_SCL SDM_IO0
 set_global_assignment -name USE_PWRMGT_SDA SDM_IO12
@@ -405,9 +404,9 @@ set_global_assignment -name VDS_FILE src/vds/qsys_top/qsys_top.vds -tag "vds::qs
 # Variant RTL source files
 set_global_assignment -name VERILOG_FILE ghrd_agilex_top.v
 set_global_assignment -name VERILOG_FILE custom_ip/debounce/debounce.v
-set_global_assignment -name VERILOG_FILE custom_ip/edge_detect/altera_edge_detector.v
+set_global_assignment -name VERILOG_FILE custom_ip/edge_detect/edge_detector.v
 set_global_assignment -name VERILOG_FILE custom_ip/sgpio_slave/sgpio_slave.v
-set_global_assignment -name VERILOG_FILE custom_ip/reset_sync/altera_reset_synchronizer.v
+set_global_assignment -name VERILOG_FILE custom_ip/reset_sync/reset_synchronizer.v
 
 # SDC files
 set_global_assignment -name SDC_FILE ghrd_timing.sdc

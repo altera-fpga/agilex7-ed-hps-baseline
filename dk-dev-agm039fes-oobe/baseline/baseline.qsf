@@ -26,7 +26,7 @@
 # Quartus version assignments
 set_global_assignment -name ORIGINAL_QUARTUS_VERSION 26.3.0
 set_global_assignment -name PROJECT_CREATION_TIME_DATE "01:03:27  JUNE 07, 2026"
-set_global_assignment -name LAST_QUARTUS_VERSION "26.3.0 Pro Edition"
+set_global_assignment -name LAST_QUARTUS_VERSION "26.3.1 Pro Edition"
 
 # Device properties
 set_global_assignment -name FAMILY "Agilex 7"
@@ -39,12 +39,10 @@ set_global_assignment -name TOP_LEVEL_ENTITY ghrd_agilex_top
 # Put all reports into the output_files directory
 set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
 # Include custom IP in IP search path
-set_global_assignment -name IP_SEARCH_PATHS "intel_custom_ip/**/*;custom_ip/**/*"
+set_global_assignment -name IP_SEARCH_PATHS "custom_ip/**/*"
 # Convert timing failures to errors
 set_global_assignment -name PROMOTE_WARNING_TO_ERROR 332148
 set_global_assignment -name PROMOTE_WARNING_TO_ERROR 12677
-# workaround to regenerate HPS EMIF IP and prevent synthesis error
-set_global_assignment -name PROJECT_IP_REGENERATION_POLICY ALWAYS_REGENERATE_IP
 
 # Configuration Assignments
 set_global_assignment -name HPS_DAP_NO_CERTIFICATE on
@@ -168,10 +166,10 @@ set_instance_assignment -name SLEW_RATE 0 -to emif_hps_noc_pll_lock_o_pll_lock_o
 set_instance_assignment -name OUTPUT_TERMINATION "SERIES 40 OHM WITHOUT CALIBRATION" -to emif_hps_noc_pll_lock_o_pll_lock_o
 set_instance_assignment -name NOC_GROUP NOC_GROUP_0 -to soc_inst|emif_hps_noc|emif_hps_noc|pll_inst -entity ghrd_agilex_top
 set_instance_assignment -name NOC_GROUP NOC_GROUP_0 -to soc_inst|emif_hps_noc|emif_hps_noc|ssm_inst -entity ghrd_agilex_top
-set_instance_assignment -name NOC_GROUP NOC_GROUP_0 -to soc_inst|emif_hps|emif_io96b_hps_inst|emif_0_ddr5comp|emif_0_ddr5comp|emif_arch_top|t0.tniu_0|tniu_0|target_0.target_inst_0 -entity ghrd_agilex_top
+set_instance_assignment -name NOC_GROUP NOC_GROUP_0 -to soc_inst|emif_io96b_ecc_hps|emif_io96b_ecc_hps|emif_0_ddr5comp|emif_arch_top|t0.tniu_0|tniu_0|target_0.target_inst_0 -entity ghrd_agilex_top
 set_instance_assignment -name NOC_GROUP NOC_GROUP_0 -to soc_inst|agilex_hps|intel_agilex_hps_inst|iniu_0|initiator_inst_0 -entity ghrd_agilex_top
-set_instance_assignment -name NOC_CONNECTION ON -from soc_inst|agilex_hps|intel_agilex_hps_inst|iniu_0|initiator_inst_0 -to soc_inst|emif_hps|emif_io96b_hps_inst|emif_0_ddr5comp|emif_0_ddr5comp|emif_arch_top|t0.tniu_0|tniu_0|target_0.target_inst_0 -entity ghrd_agilex_top
-set_instance_assignment -name NOC_TARGET_BASE_ADDRESS 0 -from soc_inst|agilex_hps|intel_agilex_hps_inst|iniu_0|initiator_inst_0 -to soc_inst|emif_hps|emif_io96b_hps_inst|emif_0_ddr5comp|emif_0_ddr5comp|emif_arch_top|t0.tniu_0|tniu_0|target_0.target_inst_0 -entity ghrd_agilex_top
+set_instance_assignment -name NOC_CONNECTION ON -from soc_inst|agilex_hps|intel_agilex_hps_inst|iniu_0|initiator_inst_0 -to soc_inst|emif_io96b_ecc_hps|emif_io96b_ecc_hps|emif_0_ddr5comp|emif_arch_top|t0.tniu_0|tniu_0|target_0.target_inst_0 -entity ghrd_agilex_top
+set_instance_assignment -name NOC_TARGET_BASE_ADDRESS 0 -from soc_inst|agilex_hps|intel_agilex_hps_inst|iniu_0|initiator_inst_0 -to soc_inst|emif_io96b_ecc_hps|emif_io96b_ecc_hps|emif_0_ddr5comp|emif_arch_top|t0.tniu_0|tniu_0|target_0.target_inst_0 -entity ghrd_agilex_top
 set_instance_assignment -name IO_STANDARD "1.8 V" -to hps_ref_clk
 set_instance_assignment -name IO_STANDARD "1.8 V" -to hps_sdmmc_CMD
 set_instance_assignment -name IO_STANDARD "1.8 V" -to hps_sdmmc_CCLK
@@ -311,7 +309,7 @@ set_global_assignment -name VDS_IP_FILE src/vds/qsys_top/ip/ocm.ip -tag "vds::qs
 set_global_assignment -name VDS_IP_FILE src/vds/qsys_top/ip/fpga_m2ocm_pb.ip -tag "vds::qsys_top"
 set_global_assignment -name VDS_IP_FILE src/vds/qsys_top/ip/cache_coherency_translator_0.ip -tag "vds::qsys_top"
 set_global_assignment -name VDS_IP_FILE src/vds/qsys_top/ip/agilex_hps.ip -tag "vds::qsys_top"
-set_global_assignment -name IP_FILE src/ip/qsys_top_emif_io96b_hps.ip
+set_global_assignment -name VDS_IP_FILE src/vds/qsys_top/ip/qsys_top_emif_io96b_ecc_hps.ip -tag "vds::qsys_top"
 set_global_assignment -name VDS_IP_FILE src/vds/qsys_top/ip/qsys_top_emif_hps_noc.ip -tag "vds::qsys_top"
 set_global_assignment -name VDS_IP_FILE src/vds/qsys_top/ip/user_rst_clkgate_0.ip -tag "vds::qsys_top"
 set_global_assignment -name VDS_FILE src/vds/qsys_top/qsys_top.vds -tag "vds::qsys_top"
@@ -319,8 +317,8 @@ set_global_assignment -name VDS_FILE src/vds/qsys_top/qsys_top.vds -tag "vds::qs
 # Variant RTL source files
 set_global_assignment -name VERILOG_FILE ghrd_agilex_top.v
 set_global_assignment -name VERILOG_FILE custom_ip/debounce/debounce.v
-set_global_assignment -name VERILOG_FILE custom_ip/edge_detect/altera_edge_detector.v
-set_global_assignment -name VERILOG_FILE custom_ip/reset_sync/altera_reset_synchronizer.v
+set_global_assignment -name VERILOG_FILE custom_ip/edge_detect/edge_detector.v
+set_global_assignment -name VERILOG_FILE custom_ip/reset_sync/reset_synchronizer.v
 
 # SDC files
 set_global_assignment -name SDC_FILE ghrd_timing.sdc

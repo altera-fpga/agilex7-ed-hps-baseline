@@ -10,17 +10,17 @@ the Altera FPGA IP License Agreement, or other applicable license
 agreement, including, without limitation, that your use is for
 the sole purpose of programming logic devices manufactured by
 Altera and sold by Altera or its authorized distributors.-->
-<ipxact:design xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014" xmlns:altera="http://www.altera.com/XMLSchema/IPXact2014/extensions">
+<ipxact:design xmlns:altera="http://www.altera.com/XMLSchema/IPXact2014/extensions" xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014">
   <ipxact:vendor>Altera Corporation</ipxact:vendor>
   <ipxact:library>subsys_hbm</ipxact:library>
   <ipxact:name>subsys_hbm</ipxact:name>
-  <ipxact:version>26.3</ipxact:version>
+  <ipxact:version>26.3.1</ipxact:version>
   <ipxact:componentInstances></ipxact:componentInstances>
   <ipxact:vendorExtensions>
     <altera:catalog_card_info>
       <altera:name>$${FILENAME}</altera:name>
       <altera:displayName>$${FILENAME}</altera:displayName>
-      <altera:version>26.3.0</altera:version>
+      <altera:version>26.3.1</altera:version>
       <altera:description></altera:description>
       <altera:tags></altera:tags>
       <altera:categories>Systems</altera:categories>
@@ -482,6 +482,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;altera_iopll&lt;/className&gt;
         &lt;version&gt;21.1.0&lt;/version&gt;
         &lt;displayName&gt;IOPLL IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -1005,6 +1006,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;altera_reset_controller&lt;/className&gt;
         &lt;version&gt;19.2.5&lt;/version&gt;
         &lt;displayName&gt;Merlin Reset Controller IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors/&gt;
@@ -3052,6 +3054,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;intel_mem_ip_reset_fanout_helper&lt;/className&gt;
         &lt;version&gt;1.1.0&lt;/version&gt;
         &lt;displayName&gt;Reset Fanout Helper for memory IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors/&gt;
@@ -4880,6 +4883,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;mem_reset_handler&lt;/className&gt;
         &lt;version&gt;1.0.0&lt;/version&gt;
         &lt;displayName&gt;Reset Handler IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors/&gt;
@@ -5223,6 +5227,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;mem_reset_handler&lt;/className&gt;
         &lt;version&gt;1.0.0&lt;/version&gt;
         &lt;displayName&gt;Reset Handler IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors/&gt;
@@ -6799,6 +6804,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;hbm_fp&lt;/className&gt;
         &lt;version&gt;10.3.0&lt;/version&gt;
         &lt;displayName&gt;High Bandwidth Memory (HBM2E) Interface Agilex 7 IP &lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -8422,6 +8428,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;altera_reset_bridge&lt;/className&gt;
         &lt;version&gt;19.2.0&lt;/version&gt;
         &lt;displayName&gt;Reset Bridge IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -8743,6 +8750,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;altera_reset_controller&lt;/className&gt;
         &lt;version&gt;19.2.5&lt;/version&gt;
         &lt;displayName&gt;Merlin Reset Controller IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors/&gt;
@@ -9302,6 +9310,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;mem_reset_handler&lt;/className&gt;
         &lt;version&gt;1.0.0&lt;/version&gt;
         &lt;displayName&gt;Reset Handler IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors/&gt;
@@ -17786,6 +17795,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;intel_noc_initiator&lt;/className&gt;
         &lt;version&gt;6.0.2&lt;/version&gt;
         &lt;displayName&gt;NoC Initiator IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -33945,8 +33955,9 @@ Altera and sold by Altera or its authorized distributors.-->
     &lt;/boundary&gt;
     &lt;originalModuleInfo&gt;
         &lt;className&gt;hydra&lt;/className&gt;
-        &lt;version&gt;6.0.0&lt;/version&gt;
+        &lt;version&gt;7.0.0&lt;/version&gt;
         &lt;displayName&gt;Test Engine IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -41702,6 +41713,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;altera_reset_controller&lt;/className&gt;
         &lt;version&gt;19.2.5&lt;/version&gt;
         &lt;displayName&gt;Merlin Reset Controller IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors/&gt;
@@ -43749,6 +43761,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;intel_mem_ip_reset_fanout_helper&lt;/className&gt;
         &lt;version&gt;1.1.0&lt;/version&gt;
         &lt;displayName&gt;Reset Fanout Helper for memory IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors/&gt;
@@ -46241,23 +46254,23 @@ Altera and sold by Altera or its authorized distributors.-->
         <ipxact:busInterfaces>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch0_ch1_sb_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch0_u0_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch4_ch5_sb_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch6_ch7_sb_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.i0_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="noc_initiator_with_wstrb.i0_axi4noc">
                 <ipxact:baseAddress>0x4000_0000</ipxact:baseAddress>
@@ -46266,11 +46279,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch0_u1_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.i1_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="noc_initiator_with_wstrb.i1_axi4noc">
                 <ipxact:baseAddress>0x0000</ipxact:baseAddress>
@@ -46279,11 +46292,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch1_u0_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.i2_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="noc_initiator_with_wstrb.i2_axi4noc">
                 <ipxact:baseAddress>0x0000</ipxact:baseAddress>
@@ -46292,11 +46305,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch1_u1_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.i3_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="noc_initiator_with_wstrb.i3_axi4noc">
                 <ipxact:baseAddress>0x0000</ipxact:baseAddress>
@@ -46305,11 +46318,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch4_u0_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.i4_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="noc_initiator_with_wstrb.i4_axi4noc">
                 <ipxact:baseAddress>0x0000</ipxact:baseAddress>
@@ -46318,11 +46331,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch4_u1_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.i5_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="noc_initiator_with_wstrb.i5_axi4noc">
                 <ipxact:baseAddress>0x0000</ipxact:baseAddress>
@@ -46331,11 +46344,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch5_u0_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.i6_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="noc_initiator_with_wstrb.i6_axi4noc">
                 <ipxact:baseAddress>0x0000</ipxact:baseAddress>
@@ -46344,11 +46357,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch5_u1_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.i7_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="noc_initiator_with_wstrb.i7_axi4noc">
                 <ipxact:baseAddress>0x0000</ipxact:baseAddress>
@@ -46357,11 +46370,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch6_u0_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.i8_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="noc_initiator_with_wstrb.i8_axi4noc">
                 <ipxact:baseAddress>0x0000</ipxact:baseAddress>
@@ -46370,11 +46383,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch6_u1_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.i9_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="noc_initiator_with_wstrb.i9_axi4noc">
                 <ipxact:baseAddress>0x0000</ipxact:baseAddress>
@@ -46383,11 +46396,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch7_u0_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.i10_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="noc_initiator_with_wstrb.i10_axi4noc">
                 <ipxact:baseAddress>0x0000</ipxact:baseAddress>
@@ -46396,11 +46409,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>hbm_fp_0.t_ch7_u1_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.i11_axi4noc</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4noc" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="noc_initiator_with_wstrb.i11_axi4noc">
                 <ipxact:baseAddress>0x0000</ipxact:baseAddress>
@@ -46409,16 +46422,16 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver0_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master></ipxact:master>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s1_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver1_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver1_axi4">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
@@ -46427,11 +46440,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s2_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver2_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver2_axi4">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
@@ -46440,11 +46453,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s3_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver3_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver3_axi4">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
@@ -46453,11 +46466,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s4_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver4_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver4_axi4">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
@@ -46466,11 +46479,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s5_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver5_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver5_axi4">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
@@ -46479,11 +46492,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s6_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver6_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver6_axi4">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
@@ -46492,11 +46505,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s7_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver7_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver7_axi4">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
@@ -46505,11 +46518,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s8_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver8_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver8_axi4">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
@@ -46518,11 +46531,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s9_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver9_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver9_axi4">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
@@ -46531,11 +46544,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s10_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver10_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver10_axi4">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
@@ -46544,11 +46557,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s11_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver11_axi4</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver11_axi4">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
@@ -46557,11 +46570,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s0_axi4lite</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4lite" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4lite" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver12_axi4l</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4lite" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4lite" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver12_axi4l">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
@@ -46570,11 +46583,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s1_axi4lite</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4lite" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4lite" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver13_axi4l</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4lite" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4lite" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver13_axi4l">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>
@@ -46583,11 +46596,11 @@ Altera and sold by Altera or its authorized distributors.-->
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>noc_initiator_with_wstrb.s2_axi4lite</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4lite" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4lite" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>traffic_generator.driver14_axi4l</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="axi4lite" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="axi4lite" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="traffic_generator.driver14_axi4l">
                 <ipxact:baseAddress>0x0000_0000_0000_0000</ipxact:baseAddress>

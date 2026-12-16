@@ -28,7 +28,7 @@ Refer to the <a href="https://altera-fpga.github.io/latest/embedded-designs/agil
 ## Project Details
 
 - **Family**: Agilex 7
-- **Quartus Version**: 26.3
+- **Quartus Version**: 26.3.1
 - **Development Kit**: Agilex 7 FPGA I-Series Transceiver-SoC Development Kit 4xF-Tile DK-SI-AGI027FD
 - **Device Part**: AGIB027R31B1E1VC
 - **Category**: HPS

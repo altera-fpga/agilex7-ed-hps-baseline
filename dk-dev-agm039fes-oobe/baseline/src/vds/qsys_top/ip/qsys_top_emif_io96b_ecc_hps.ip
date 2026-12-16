@@ -1,0 +1,1207 @@
+<?xml version="1.0" ?>
+<!--Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic
+functions, and any output files from any of the foregoing
+(including device programming or simulation files), and any
+associated documentation or information are expressly subject
+to the terms and conditions of the Altera Program License
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.-->
+<ipxact:component xmlns:altera="http://www.altera.com/XMLSchema/IPXact2014/extensions" xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014">
+  <ipxact:vendor>Altera Corporation</ipxact:vendor>
+  <ipxact:library>qsys_top_emif_io96b_ecc_hps</ipxact:library>
+  <ipxact:name>emif_io96b_ecc_hps</ipxact:name>
+  <ipxact:version>1.0</ipxact:version>
+  <ipxact:busInterfaces>
+    <ipxact:busInterface>
+      <ipxact:name>mem_0</ipxact:name>
+      <ipxact:busType vendor="altera" library="altera" name="conduit" version="26.3"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="altera" library="altera" name="conduit" version="26.3"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>mem_cs_n</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>mem_0_cs_n</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>mem_ca</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>mem_0_ca</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>mem_dq</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>mem_0_dq</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>mem_dqs_t</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>mem_0_dqs_t</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>mem_dqs_c</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>mem_0_dqs_c</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>mem_alert_n</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>mem_0_alert_n</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>mem_dm_n</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>mem_0_dm_n</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="associatedClock" type="string">
+          <ipxact:name>associatedClock</ipxact:name>
+          <ipxact:displayName>associatedClock</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="associatedReset" type="string">
+          <ipxact:name>associatedReset</ipxact:name>
+          <ipxact:displayName>associatedReset</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="prSafe" type="bit">
+          <ipxact:name>prSafe</ipxact:name>
+          <ipxact:displayName>Partial Reconfiguration Safe</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>mem_ck_0</ipxact:name>
+      <ipxact:busType vendor="altera" library="altera" name="conduit" version="26.3"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="altera" library="altera" name="conduit" version="26.3"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>mem_ck_t</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>mem_0_ck_t</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>mem_ck_c</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>mem_0_ck_c</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="associatedClock" type="string">
+          <ipxact:name>associatedClock</ipxact:name>
+          <ipxact:displayName>associatedClock</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="associatedReset" type="string">
+          <ipxact:name>associatedReset</ipxact:name>
+          <ipxact:displayName>associatedReset</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="prSafe" type="bit">
+          <ipxact:name>prSafe</ipxact:name>
+          <ipxact:displayName>Partial Reconfiguration Safe</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>mem_reset_n_0</ipxact:name>
+      <ipxact:busType vendor="altera" library="altera" name="conduit" version="26.3"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="altera" library="altera" name="conduit" version="26.3"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>mem_reset_n</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>mem_0_reset_n</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="associatedClock" type="string">
+          <ipxact:name>associatedClock</ipxact:name>
+          <ipxact:displayName>associatedClock</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="associatedReset" type="string">
+          <ipxact:name>associatedReset</ipxact:name>
+          <ipxact:displayName>associatedReset</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="prSafe" type="bit">
+          <ipxact:name>prSafe</ipxact:name>
+          <ipxact:displayName>Partial Reconfiguration Safe</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>oct_0</ipxact:name>
+      <ipxact:busType vendor="altera" library="altera" name="conduit" version="26.3"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="altera" library="altera" name="conduit" version="26.3"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>oct_rzqin</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>oct_rzqin_0</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="associatedClock" type="string">
+          <ipxact:name>associatedClock</ipxact:name>
+          <ipxact:displayName>associatedClock</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="associatedReset" type="string">
+          <ipxact:name>associatedReset</ipxact:name>
+          <ipxact:displayName>associatedReset</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="prSafe" type="bit">
+          <ipxact:name>prSafe</ipxact:name>
+          <ipxact:displayName>Partial Reconfiguration Safe</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>s0_noc_axi4noc_hps</ipxact:name>
+      <ipxact:busType vendor="altera" library="altera" name="hps_axi4noc" version="26.3"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="altera" library="altera" name="hps_axi4noc" version="26.3"></ipxact:abstractionRef>
+          <ipxact:portMaps></ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="internalHPath" type="string">
+          <ipxact:name>internalHPath</ipxact:name>
+          <ipxact:displayName>Internal HPath</ipxact:displayName>
+          <ipxact:value>emif_0_ddr5comp|emif_arch_top|t0.tniu_0|tniu_0|target_0.target_inst_0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="memorySpan" type="string">
+          <ipxact:name>memorySpan</ipxact:name>
+          <ipxact:displayName>memorySpan</ipxact:displayName>
+          <ipxact:value>0x200000000</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="regFunctionHPath" type="string">
+          <ipxact:name>regFunctionHPath</ipxact:name>
+          <ipxact:displayName>regFunctionHPath</ipxact:displayName>
+          <ipxact:value>emif_0_ddr5comp.emif_arch_top.t0.tniu_0.tniu_0.target_0.target_inst_0</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+      <ipxact:vendorExtensions>
+        <altera:altera_assignments>
+          <ipxact:parameters>
+            <ipxact:parameter parameterId="mem_capacity_gbits" type="string">
+              <ipxact:name>mem_capacity_gbits</ipxact:name>
+              <ipxact:value>32</ipxact:value>
+            </ipxact:parameter>
+          </ipxact:parameters>
+        </altera:altera_assignments>
+      </ipxact:vendorExtensions>
+    </ipxact:busInterface>
+    <ipxact:busInterface>
+      <ipxact:name>ref_clk</ipxact:name>
+      <ipxact:busType vendor="altera" library="altera" name="clock" version="26.3"></ipxact:busType>
+      <ipxact:abstractionTypes>
+        <ipxact:abstractionType>
+          <ipxact:abstractionRef vendor="altera" library="altera" name="clock" version="26.3"></ipxact:abstractionRef>
+          <ipxact:portMaps>
+            <ipxact:portMap>
+              <ipxact:logicalPort>
+                <ipxact:name>clk</ipxact:name>
+              </ipxact:logicalPort>
+              <ipxact:physicalPort>
+                <ipxact:name>ref_clk</ipxact:name>
+              </ipxact:physicalPort>
+            </ipxact:portMap>
+          </ipxact:portMaps>
+        </ipxact:abstractionType>
+      </ipxact:abstractionTypes>
+      <ipxact:slave></ipxact:slave>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="clockRate" type="longint">
+          <ipxact:name>clockRate</ipxact:name>
+          <ipxact:displayName>Clock rate</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="externallyDriven" type="bit">
+          <ipxact:name>externallyDriven</ipxact:name>
+          <ipxact:displayName>Externally driven</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="ptfSchematicName" type="string">
+          <ipxact:name>ptfSchematicName</ipxact:name>
+          <ipxact:displayName>PTF schematic name</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+    </ipxact:busInterface>
+  </ipxact:busInterfaces>
+  <ipxact:model>
+    <ipxact:views>
+      <ipxact:view>
+        <ipxact:name>QUARTUS_SYNTH</ipxact:name>
+        <ipxact:envIdentifier>:quartus.altera.com:</ipxact:envIdentifier>
+        <ipxact:componentInstantiationRef>QUARTUS_SYNTH</ipxact:componentInstantiationRef>
+      </ipxact:view>
+    </ipxact:views>
+    <ipxact:instantiations>
+      <ipxact:componentInstantiation>
+        <ipxact:name>QUARTUS_SYNTH</ipxact:name>
+        <ipxact:moduleName>emif_io96b_ecc_hps</ipxact:moduleName>
+        <ipxact:fileSetRef>
+          <ipxact:localName>QUARTUS_SYNTH</ipxact:localName>
+        </ipxact:fileSetRef>
+        <ipxact:parameters></ipxact:parameters>
+      </ipxact:componentInstantiation>
+    </ipxact:instantiations>
+    <ipxact:ports>
+      <ipxact:port>
+        <ipxact:name>mem_0_cs_n</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>out</ipxact:direction>
+          <ipxact:vectors></ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC_VECTOR</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>mem_0_ca</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>out</ipxact:direction>
+          <ipxact:vectors>
+            <ipxact:vector>
+              <ipxact:left>0</ipxact:left>
+              <ipxact:right>12</ipxact:right>
+            </ipxact:vector>
+          </ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC_VECTOR</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>mem_0_dq</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>inout</ipxact:direction>
+          <ipxact:vectors>
+            <ipxact:vector>
+              <ipxact:left>0</ipxact:left>
+              <ipxact:right>31</ipxact:right>
+            </ipxact:vector>
+          </ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC_VECTOR</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>mem_0_dqs_t</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>inout</ipxact:direction>
+          <ipxact:vectors>
+            <ipxact:vector>
+              <ipxact:left>0</ipxact:left>
+              <ipxact:right>3</ipxact:right>
+            </ipxact:vector>
+          </ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC_VECTOR</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>mem_0_dqs_c</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>inout</ipxact:direction>
+          <ipxact:vectors>
+            <ipxact:vector>
+              <ipxact:left>0</ipxact:left>
+              <ipxact:right>3</ipxact:right>
+            </ipxact:vector>
+          </ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC_VECTOR</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>mem_0_alert_n</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>in</ipxact:direction>
+          <ipxact:vectors></ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>mem_0_dm_n</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>out</ipxact:direction>
+          <ipxact:vectors>
+            <ipxact:vector>
+              <ipxact:left>0</ipxact:left>
+              <ipxact:right>3</ipxact:right>
+            </ipxact:vector>
+          </ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC_VECTOR</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>mem_0_ck_t</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>out</ipxact:direction>
+          <ipxact:vectors></ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC_VECTOR</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>mem_0_ck_c</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>out</ipxact:direction>
+          <ipxact:vectors></ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC_VECTOR</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>mem_0_reset_n</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>out</ipxact:direction>
+          <ipxact:vectors></ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>oct_rzqin_0</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>in</ipxact:direction>
+          <ipxact:vectors></ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+      <ipxact:port>
+        <ipxact:name>ref_clk</ipxact:name>
+        <ipxact:wire>
+          <ipxact:direction>in</ipxact:direction>
+          <ipxact:vectors></ipxact:vectors>
+          <ipxact:wireTypeDefs>
+            <ipxact:wireTypeDef>
+              <ipxact:typeName>STD_LOGIC</ipxact:typeName>
+              <ipxact:viewRef>QUARTUS_SYNTH</ipxact:viewRef>
+            </ipxact:wireTypeDef>
+          </ipxact:wireTypeDefs>
+        </ipxact:wire>
+      </ipxact:port>
+    </ipxact:ports>
+  </ipxact:model>
+  <ipxact:vendorExtensions>
+    <altera:entity_info>
+      <ipxact:vendor>Altera Corporation</ipxact:vendor>
+      <ipxact:library>qsys_top_emif_io96b_ecc_hps</ipxact:library>
+      <ipxact:name>emif_io96b_ecc_hps</ipxact:name>
+      <ipxact:version>1.0</ipxact:version>
+    </altera:entity_info>
+    <altera:altera_module_parameters>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="TULIP_SYSINFO_UNIQUE_ID" type="string">
+          <ipxact:name>TULIP_SYSINFO_UNIQUE_ID</ipxact:name>
+          <ipxact:displayName>TULIP: instance ID</ipxact:displayName>
+          <ipxact:value>qsys_top_emif_io96b_ecc_hps_emif_io96b_ecc_hps</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYSINFO_BOARD" type="string">
+          <ipxact:name>SYSINFO_BOARD</ipxact:name>
+          <ipxact:displayName>SYSINFO_BOARD</ipxact:displayName>
+          <ipxact:value>default</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYSINFO_BOARD_TRAIT" type="string">
+          <ipxact:name>SYSINFO_BOARD_TRAIT</ipxact:name>
+          <ipxact:displayName>SYSINFO_BOARD_TRAIT</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYSINFO_DEVICE" type="string">
+          <ipxact:name>SYSINFO_DEVICE</ipxact:name>
+          <ipxact:displayName>SYSINFO_DEVICE</ipxact:displayName>
+          <ipxact:value>AGMF039R47A1E2VR0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYSINFO_DEVICE_FAMILY" type="string">
+          <ipxact:name>SYSINFO_DEVICE_FAMILY</ipxact:name>
+          <ipxact:displayName>SYSINFO_DEVICE_FAMILY</ipxact:displayName>
+          <ipxact:value>Agilex 7</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYSINFO_DEVICE_SPEEDGRADE" type="string">
+          <ipxact:name>SYSINFO_DEVICE_SPEEDGRADE</ipxact:name>
+          <ipxact:displayName>SYSINFO_DEVICE_SPEEDGRADE</ipxact:displayName>
+          <ipxact:value>2</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYSINFO_DEVICE_DIE_REVISIONS" type="string">
+          <ipxact:name>SYSINFO_DEVICE_DIE_REVISIONS</ipxact:name>
+          <ipxact:displayName>SYSINFO_DEVICE_DIE_REVISIONS</ipxact:displayName>
+          <ipxact:value>HSSI_GDR_REVB,HSSI_RNR_REVB,MAIN_FP8_REVA,UIB_HBM_REVA</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYSINFO_DEVICE_TEMPERATURE_GRADE" type="string">
+          <ipxact:name>SYSINFO_DEVICE_TEMPERATURE_GRADE</ipxact:name>
+          <ipxact:displayName>SYSINFO_DEVICE_TEMPERATURE_GRADE</ipxact:displayName>
+          <ipxact:value>EXTENDED</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYSINFO_DEVICE_POWER_MODEL" type="string">
+          <ipxact:name>SYSINFO_DEVICE_POWER_MODEL</ipxact:name>
+          <ipxact:displayName>SYSINFO_DEVICE_POWER_MODEL</ipxact:displayName>
+          <ipxact:value>STANDARD_POWER</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYSINFO_SUPPORTS_VID" type="string">
+          <ipxact:name>SYSINFO_SUPPORTS_VID</ipxact:name>
+          <ipxact:displayName>SYSINFO_SUPPORTS_VID</ipxact:displayName>
+          <ipxact:value>1</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYSINFO_DEVICE_IOBANK_REVISION" type="string">
+          <ipxact:name>SYSINFO_DEVICE_IOBANK_REVISION</ipxact:name>
+          <ipxact:displayName>SYSINFO_DEVICE_IOBANK_REVISION</ipxact:displayName>
+          <ipxact:value>IO96B</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYSINFO_DEVICE_GROUP" type="string">
+          <ipxact:name>SYSINFO_DEVICE_GROUP</ipxact:name>
+          <ipxact:displayName>SYSINFO_DEVICE_GROUP</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYSINFO_FAMILY_VARIANT" type="string">
+          <ipxact:name>SYSINFO_FAMILY_VARIANT</ipxact:name>
+          <ipxact:displayName>SYSINFO_FAMILY_VARIANT</ipxact:displayName>
+          <ipxact:value>M-Series with both HPS and 32GB HBM</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="SYSINFO_DEVICE_BASE_DIE" type="string">
+          <ipxact:name>SYSINFO_DEVICE_BASE_DIE</ipxact:name>
+          <ipxact:displayName>SYSINFO_DEVICE_BASE_DIE</ipxact:displayName>
+          <ipxact:value>FP8</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="EMIF_PROTOCOL" type="string">
+          <ipxact:name>EMIF_PROTOCOL</ipxact:name>
+          <ipxact:displayName>Technology Generation</ipxact:displayName>
+          <ipxact:value>DDR5_COMP</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="EMIF_TOPOLOGY" type="string">
+          <ipxact:name>EMIF_TOPOLOGY</ipxact:name>
+          <ipxact:displayName>HPS-EMIF Configuration</ipxact:displayName>
+          <ipxact:value>1x32</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="EMIF_RZQ_SHARING" type="bit">
+          <ipxact:name>EMIF_RZQ_SHARING</ipxact:name>
+          <ipxact:displayName>Enable RZQ Sharing</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="EMIF_REF_CLK_SHARING" type="bit">
+          <ipxact:name>EMIF_REF_CLK_SHARING</ipxact:name>
+          <ipxact:displayName>Enable Reference Clock Sharing</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="EX_DESIGN_EMIF_INDEX" type="string">
+          <ipxact:name>EX_DESIGN_EMIF_INDEX</ipxact:name>
+          <ipxact:displayName>Example Design EMIF Index</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+    </altera:altera_module_parameters>
+    <altera:altera_system_parameters>
+      <ipxact:parameters>
+        <ipxact:parameter parameterId="board" type="string">
+          <ipxact:name>board</ipxact:name>
+          <ipxact:displayName>Board</ipxact:displayName>
+          <ipxact:value>default</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="device" type="string">
+          <ipxact:name>device</ipxact:name>
+          <ipxact:displayName>Device</ipxact:displayName>
+          <ipxact:value>AGMF039R47A1E2VR0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="deviceFamily" type="string">
+          <ipxact:name>deviceFamily</ipxact:name>
+          <ipxact:displayName>Device family</ipxact:displayName>
+          <ipxact:value>Agilex 7</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="deviceSpeedGrade" type="string">
+          <ipxact:name>deviceSpeedGrade</ipxact:name>
+          <ipxact:displayName>Device Speed Grade</ipxact:displayName>
+          <ipxact:value>2</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="generationId" type="int">
+          <ipxact:name>generationId</ipxact:name>
+          <ipxact:displayName>Generation Id</ipxact:displayName>
+          <ipxact:value>0</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="bonusData" type="string">
+          <ipxact:name>bonusData</ipxact:name>
+          <ipxact:displayName>bonusData</ipxact:displayName>
+          <ipxact:value>bonusData 
+{
+   element $system
+   {
+      datum _originalDeviceFamily
+      {
+         value = "Agilex 7";
+         type = "String";
+      }
+   }
+   element emif_io96b_ecc_hps
+   {
+      datum _sortIndex
+      {
+         value = "0";
+         type = "int";
+      }
+   }
+}
+</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="hideFromIPCatalog" type="bit">
+          <ipxact:name>hideFromIPCatalog</ipxact:name>
+          <ipxact:displayName>Hide from IP Catalog</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="lockedInterfaceDefinition" type="string">
+          <ipxact:name>lockedInterfaceDefinition</ipxact:name>
+          <ipxact:displayName>lockedInterfaceDefinition</ipxact:displayName>
+          <ipxact:value>&lt;boundaryDefinition&gt;
+    &lt;interfaces&gt;
+        &lt;interface&gt;
+            &lt;name&gt;mem_0&lt;/name&gt;
+            &lt;type&gt;conduit&lt;/type&gt;
+            &lt;isStart&gt;false&lt;/isStart&gt;
+            &lt;ports&gt;
+                &lt;port&gt;
+                    &lt;name&gt;mem_0_cs_n&lt;/name&gt;
+                    &lt;role&gt;mem_cs_n&lt;/role&gt;
+                    &lt;direction&gt;Output&lt;/direction&gt;
+                    &lt;width&gt;1&lt;/width&gt;
+                    &lt;lowerBound&gt;0&lt;/lowerBound&gt;
+                    &lt;vhdlType&gt;STD_LOGIC_VECTOR&lt;/vhdlType&gt;
+                    &lt;terminationValue&gt;0&lt;/terminationValue&gt;
+                &lt;/port&gt;
+                &lt;port&gt;
+                    &lt;name&gt;mem_0_ca&lt;/name&gt;
+                    &lt;role&gt;mem_ca&lt;/role&gt;
+                    &lt;direction&gt;Output&lt;/direction&gt;
+                    &lt;width&gt;13&lt;/width&gt;
+                    &lt;lowerBound&gt;0&lt;/lowerBound&gt;
+                    &lt;vhdlType&gt;STD_LOGIC_VECTOR&lt;/vhdlType&gt;
+                    &lt;terminationValue&gt;0&lt;/terminationValue&gt;
+                &lt;/port&gt;
+                &lt;port&gt;
+                    &lt;name&gt;mem_0_dq&lt;/name&gt;
+                    &lt;role&gt;mem_dq&lt;/role&gt;
+                    &lt;direction&gt;Bidir&lt;/direction&gt;
+                    &lt;width&gt;32&lt;/width&gt;
+                    &lt;lowerBound&gt;0&lt;/lowerBound&gt;
+                    &lt;vhdlType&gt;STD_LOGIC_VECTOR&lt;/vhdlType&gt;
+                    &lt;terminationValue&gt;0&lt;/terminationValue&gt;
+                &lt;/port&gt;
+                &lt;port&gt;
+                    &lt;name&gt;mem_0_dqs_t&lt;/name&gt;
+                    &lt;role&gt;mem_dqs_t&lt;/role&gt;
+                    &lt;direction&gt;Bidir&lt;/direction&gt;
+                    &lt;width&gt;4&lt;/width&gt;
+                    &lt;lowerBound&gt;0&lt;/lowerBound&gt;
+                    &lt;vhdlType&gt;STD_LOGIC_VECTOR&lt;/vhdlType&gt;
+                    &lt;terminationValue&gt;0&lt;/terminationValue&gt;
+                &lt;/port&gt;
+                &lt;port&gt;
+                    &lt;name&gt;mem_0_dqs_c&lt;/name&gt;
+                    &lt;role&gt;mem_dqs_c&lt;/role&gt;
+                    &lt;direction&gt;Bidir&lt;/direction&gt;
+                    &lt;width&gt;4&lt;/width&gt;
+                    &lt;lowerBound&gt;0&lt;/lowerBound&gt;
+                    &lt;vhdlType&gt;STD_LOGIC_VECTOR&lt;/vhdlType&gt;
+                    &lt;terminationValue&gt;0&lt;/terminationValue&gt;
+                &lt;/port&gt;
+                &lt;port&gt;
+                    &lt;name&gt;mem_0_alert_n&lt;/name&gt;
+                    &lt;role&gt;mem_alert_n&lt;/role&gt;
+                    &lt;direction&gt;Input&lt;/direction&gt;
+                    &lt;width&gt;1&lt;/width&gt;
+                    &lt;lowerBound&gt;0&lt;/lowerBound&gt;
+                    &lt;vhdlType&gt;STD_LOGIC&lt;/vhdlType&gt;
+                    &lt;terminationValue&gt;0&lt;/terminationValue&gt;
+                &lt;/port&gt;
+                &lt;port&gt;
+                    &lt;name&gt;mem_0_dm_n&lt;/name&gt;
+                    &lt;role&gt;mem_dm_n&lt;/role&gt;
+                    &lt;direction&gt;Output&lt;/direction&gt;
+                    &lt;width&gt;4&lt;/width&gt;
+                    &lt;lowerBound&gt;0&lt;/lowerBound&gt;
+                    &lt;vhdlType&gt;STD_LOGIC_VECTOR&lt;/vhdlType&gt;
+                    &lt;terminationValue&gt;0&lt;/terminationValue&gt;
+                &lt;/port&gt;
+            &lt;/ports&gt;
+            &lt;assignments&gt;
+                &lt;assignmentValueMap/&gt;
+            &lt;/assignments&gt;
+            &lt;parameters&gt;
+                &lt;parameterValueMap&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;associatedClock&lt;/key&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;associatedReset&lt;/key&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;prSafe&lt;/key&gt;
+                        &lt;value&gt;false&lt;/value&gt;
+                    &lt;/entry&gt;
+                &lt;/parameterValueMap&gt;
+            &lt;/parameters&gt;
+        &lt;/interface&gt;
+        &lt;interface&gt;
+            &lt;name&gt;mem_ck_0&lt;/name&gt;
+            &lt;type&gt;conduit&lt;/type&gt;
+            &lt;isStart&gt;false&lt;/isStart&gt;
+            &lt;ports&gt;
+                &lt;port&gt;
+                    &lt;name&gt;mem_0_ck_t&lt;/name&gt;
+                    &lt;role&gt;mem_ck_t&lt;/role&gt;
+                    &lt;direction&gt;Output&lt;/direction&gt;
+                    &lt;width&gt;1&lt;/width&gt;
+                    &lt;lowerBound&gt;0&lt;/lowerBound&gt;
+                    &lt;vhdlType&gt;STD_LOGIC_VECTOR&lt;/vhdlType&gt;
+                    &lt;terminationValue&gt;0&lt;/terminationValue&gt;
+                &lt;/port&gt;
+                &lt;port&gt;
+                    &lt;name&gt;mem_0_ck_c&lt;/name&gt;
+                    &lt;role&gt;mem_ck_c&lt;/role&gt;
+                    &lt;direction&gt;Output&lt;/direction&gt;
+                    &lt;width&gt;1&lt;/width&gt;
+                    &lt;lowerBound&gt;0&lt;/lowerBound&gt;
+                    &lt;vhdlType&gt;STD_LOGIC_VECTOR&lt;/vhdlType&gt;
+                    &lt;terminationValue&gt;0&lt;/terminationValue&gt;
+                &lt;/port&gt;
+            &lt;/ports&gt;
+            &lt;assignments&gt;
+                &lt;assignmentValueMap/&gt;
+            &lt;/assignments&gt;
+            &lt;parameters&gt;
+                &lt;parameterValueMap&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;associatedClock&lt;/key&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;associatedReset&lt;/key&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;prSafe&lt;/key&gt;
+                        &lt;value&gt;false&lt;/value&gt;
+                    &lt;/entry&gt;
+                &lt;/parameterValueMap&gt;
+            &lt;/parameters&gt;
+        &lt;/interface&gt;
+        &lt;interface&gt;
+            &lt;name&gt;mem_reset_n_0&lt;/name&gt;
+            &lt;type&gt;conduit&lt;/type&gt;
+            &lt;isStart&gt;false&lt;/isStart&gt;
+            &lt;ports&gt;
+                &lt;port&gt;
+                    &lt;name&gt;mem_0_reset_n&lt;/name&gt;
+                    &lt;role&gt;mem_reset_n&lt;/role&gt;
+                    &lt;direction&gt;Output&lt;/direction&gt;
+                    &lt;width&gt;1&lt;/width&gt;
+                    &lt;lowerBound&gt;0&lt;/lowerBound&gt;
+                    &lt;vhdlType&gt;STD_LOGIC&lt;/vhdlType&gt;
+                    &lt;terminationValue&gt;0&lt;/terminationValue&gt;
+                &lt;/port&gt;
+            &lt;/ports&gt;
+            &lt;assignments&gt;
+                &lt;assignmentValueMap/&gt;
+            &lt;/assignments&gt;
+            &lt;parameters&gt;
+                &lt;parameterValueMap&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;associatedClock&lt;/key&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;associatedReset&lt;/key&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;prSafe&lt;/key&gt;
+                        &lt;value&gt;false&lt;/value&gt;
+                    &lt;/entry&gt;
+                &lt;/parameterValueMap&gt;
+            &lt;/parameters&gt;
+        &lt;/interface&gt;
+        &lt;interface&gt;
+            &lt;name&gt;oct_0&lt;/name&gt;
+            &lt;type&gt;conduit&lt;/type&gt;
+            &lt;isStart&gt;false&lt;/isStart&gt;
+            &lt;ports&gt;
+                &lt;port&gt;
+                    &lt;name&gt;oct_rzqin_0&lt;/name&gt;
+                    &lt;role&gt;oct_rzqin&lt;/role&gt;
+                    &lt;direction&gt;Input&lt;/direction&gt;
+                    &lt;width&gt;1&lt;/width&gt;
+                    &lt;lowerBound&gt;0&lt;/lowerBound&gt;
+                    &lt;vhdlType&gt;STD_LOGIC&lt;/vhdlType&gt;
+                    &lt;terminationValue&gt;0&lt;/terminationValue&gt;
+                &lt;/port&gt;
+            &lt;/ports&gt;
+            &lt;assignments&gt;
+                &lt;assignmentValueMap/&gt;
+            &lt;/assignments&gt;
+            &lt;parameters&gt;
+                &lt;parameterValueMap&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;associatedClock&lt;/key&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;associatedReset&lt;/key&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;prSafe&lt;/key&gt;
+                        &lt;value&gt;false&lt;/value&gt;
+                    &lt;/entry&gt;
+                &lt;/parameterValueMap&gt;
+            &lt;/parameters&gt;
+        &lt;/interface&gt;
+        &lt;interface&gt;
+            &lt;name&gt;s0_noc_axi4noc_hps&lt;/name&gt;
+            &lt;type&gt;hps_axi4noc&lt;/type&gt;
+            &lt;isStart&gt;false&lt;/isStart&gt;
+            &lt;ports/&gt;
+            &lt;assignments&gt;
+                &lt;assignmentValueMap&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;mem_capacity_gbits&lt;/key&gt;
+                        &lt;value&gt;32&lt;/value&gt;
+                    &lt;/entry&gt;
+                &lt;/assignmentValueMap&gt;
+            &lt;/assignments&gt;
+            &lt;parameters&gt;
+                &lt;parameterValueMap&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;internalHPath&lt;/key&gt;
+                        &lt;value&gt;emif_0_ddr5comp|emif_arch_top|t0.tniu_0|tniu_0|target_0.target_inst_0&lt;/value&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;memorySpan&lt;/key&gt;
+                        &lt;value&gt;0x200000000&lt;/value&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;regFunctionHPath&lt;/key&gt;
+                        &lt;value&gt;emif_0_ddr5comp.emif_arch_top.t0.tniu_0.tniu_0.target_0.target_inst_0&lt;/value&gt;
+                    &lt;/entry&gt;
+                &lt;/parameterValueMap&gt;
+            &lt;/parameters&gt;
+        &lt;/interface&gt;
+        &lt;interface&gt;
+            &lt;name&gt;ref_clk&lt;/name&gt;
+            &lt;type&gt;clock&lt;/type&gt;
+            &lt;isStart&gt;false&lt;/isStart&gt;
+            &lt;ports&gt;
+                &lt;port&gt;
+                    &lt;name&gt;ref_clk&lt;/name&gt;
+                    &lt;role&gt;clk&lt;/role&gt;
+                    &lt;direction&gt;Input&lt;/direction&gt;
+                    &lt;width&gt;1&lt;/width&gt;
+                    &lt;lowerBound&gt;0&lt;/lowerBound&gt;
+                    &lt;vhdlType&gt;STD_LOGIC&lt;/vhdlType&gt;
+                    &lt;terminationValue&gt;0&lt;/terminationValue&gt;
+                &lt;/port&gt;
+            &lt;/ports&gt;
+            &lt;assignments&gt;
+                &lt;assignmentValueMap/&gt;
+            &lt;/assignments&gt;
+            &lt;parameters&gt;
+                &lt;parameterValueMap&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;clockRate&lt;/key&gt;
+                        &lt;value&gt;0&lt;/value&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;externallyDriven&lt;/key&gt;
+                        &lt;value&gt;false&lt;/value&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;ptfSchematicName&lt;/key&gt;
+                    &lt;/entry&gt;
+                &lt;/parameterValueMap&gt;
+            &lt;/parameters&gt;
+        &lt;/interface&gt;
+    &lt;/interfaces&gt;
+&lt;/boundaryDefinition&gt;</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="systemInfos" type="string">
+          <ipxact:name>systemInfos</ipxact:name>
+          <ipxact:displayName>systemInfos</ipxact:displayName>
+          <ipxact:value>&lt;systemInfosDefinition&gt;
+    &lt;connPtSystemInfos/&gt;
+&lt;/systemInfosDefinition&gt;</ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="dflBitArray" type="string">
+          <ipxact:name>dflBitArray</ipxact:name>
+          <ipxact:displayName>dflBitArray</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+        <ipxact:parameter parameterId="cpuInfo" type="string">
+          <ipxact:name>cpuInfo</ipxact:name>
+          <ipxact:displayName>cpuInfo</ipxact:displayName>
+          <ipxact:value></ipxact:value>
+        </ipxact:parameter>
+      </ipxact:parameters>
+    </altera:altera_system_parameters>
+    <altera:altera_interface_boundary>
+      <altera:interface_mapping altera:name="mem_0" altera:internal="emif_io96b_ecc_hps.mem_0" altera:type="conduit" altera:dir="end">
+        <altera:port_mapping altera:name="mem_0_alert_n" altera:internal="mem_0_alert_n"></altera:port_mapping>
+        <altera:port_mapping altera:name="mem_0_ca" altera:internal="mem_0_ca"></altera:port_mapping>
+        <altera:port_mapping altera:name="mem_0_cs_n" altera:internal="mem_0_cs_n"></altera:port_mapping>
+        <altera:port_mapping altera:name="mem_0_dm_n" altera:internal="mem_0_dm_n"></altera:port_mapping>
+        <altera:port_mapping altera:name="mem_0_dq" altera:internal="mem_0_dq"></altera:port_mapping>
+        <altera:port_mapping altera:name="mem_0_dqs_c" altera:internal="mem_0_dqs_c"></altera:port_mapping>
+        <altera:port_mapping altera:name="mem_0_dqs_t" altera:internal="mem_0_dqs_t"></altera:port_mapping>
+      </altera:interface_mapping>
+      <altera:interface_mapping altera:name="mem_ck_0" altera:internal="emif_io96b_ecc_hps.mem_ck_0" altera:type="conduit" altera:dir="end">
+        <altera:port_mapping altera:name="mem_0_ck_c" altera:internal="mem_0_ck_c"></altera:port_mapping>
+        <altera:port_mapping altera:name="mem_0_ck_t" altera:internal="mem_0_ck_t"></altera:port_mapping>
+      </altera:interface_mapping>
+      <altera:interface_mapping altera:name="mem_reset_n" altera:internal="emif_io96b_ecc_hps.mem_reset_n"></altera:interface_mapping>
+      <altera:interface_mapping altera:name="mem_reset_n_0" altera:internal="emif_io96b_ecc_hps.mem_reset_n_0" altera:type="conduit" altera:dir="end">
+        <altera:port_mapping altera:name="mem_0_reset_n" altera:internal="mem_0_reset_n"></altera:port_mapping>
+      </altera:interface_mapping>
+      <altera:interface_mapping altera:name="oct_0" altera:internal="emif_io96b_ecc_hps.oct_0" altera:type="conduit" altera:dir="end">
+        <altera:port_mapping altera:name="oct_rzqin_0" altera:internal="oct_rzqin_0"></altera:port_mapping>
+      </altera:interface_mapping>
+      <altera:interface_mapping altera:name="ref_clk" altera:internal="emif_io96b_ecc_hps.ref_clk" altera:type="clock" altera:dir="end">
+        <altera:port_mapping altera:name="ref_clk" altera:internal="ref_clk"></altera:port_mapping>
+      </altera:interface_mapping>
+      <altera:interface_mapping altera:name="s0_noc_axi4noc_hps" altera:internal="emif_io96b_ecc_hps.s0_noc_axi4noc_hps" altera:type="hps_axi4noc" altera:dir="end"></altera:interface_mapping>
+    </altera:altera_interface_boundary>
+    <altera:altera_ecc_parameter_mappings altera:parentModule="">
+      <altera:altera_ecc_module_parameters_mapping altera:subModule="emif_0_ddr5comp" altera:version="5.0.0" altera:kind="emif_io96b_ddr5comp">
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TDFE_NS" altera:parameterValue="80.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_CS_TX_EQUALIZATION" altera:parameterValue="OFF"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_DIE_DENSITY_GBITS" altera:parameterValue="16"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_RD_PREAMBLE_MODE" altera:parameterValue="2.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TDQSCK_MIN_CYC" altera:parameterValue="-0.32501"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_NOC_PLL_REFCLK_FREQ_MHZ" altera:parameterValue="100"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="TURNAROUND_R2W_SAMECS_CYC" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_CHANNEL_CS_WIDTH" altera:parameterValue="1"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_FIXED_W_PRIORITY" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_R_S_CK_OUTPUT_OHM" altera:parameterValue="SERIES_34_OHM_CAL"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TPD_MIN_NS" altera:parameterValue="7.5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="INSTANCE_ID" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_R_S_DQ_OUTPUT_OHM" altera:parameterValue="SERIES_34_OHM_CAL"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_DQ_VREF" altera:parameterValue="71.82"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_WR_PREAMBLE_MODE" altera:parameterValue="1.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_ECC_WRITEBACK_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TRCD_NS" altera:parameterValue="17.5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TRFC2_NS" altera:parameterValue="160.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_DIE_DQ_WIDTH" altera:parameterValue="16"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_TG_WIDE_IF" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_ODT_DQ_X_IDLE" altera:parameterValue="5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TRC_NS" altera:parameterValue="49.5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_OPERATING_FREQ_MHZ" altera:parameterValue="1600"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TWTRA_NS" altera:parameterValue="22.5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_FIXED_R_PRIORITY" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TRRD_L_NS" altera:parameterValue="5.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_RD_POSTAMBLE_MODE" altera:parameterValue="0.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TDQSCK_CYC" altera:parameterValue="0.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_AC_PLACEMENT" altera:parameterValue="BOT"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TRFCSB_NS" altera:parameterValue="130.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TDQSS_MAX_CYC" altera:parameterValue="0.375"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_AUTO_PRECHARGE_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_FIXED_PRIORITY_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_REFCLK_FREQ_MHZ_AUTOSET_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_SIDEBAND_ACCESS_MODE_AUTOSET_EN" altera:parameterValue="true"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_DQ_VREF" altera:parameterValue="46"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_GEN_SYNTH" altera:parameterValue="true"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TCCD_S_CYC" altera:parameterValue="8.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_NUM_CHANNELS" altera:parameterValue="1"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TCCD_L_NS" altera:parameterValue="5.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_USER_PLL_OUTPUT_FREQ_MHZ_AUTOSET_EN" altera:parameterValue="true"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="TURNAROUND_W2W_SAMECS_CYC" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_PMON_INTERNAL_JAMB_EN" altera:parameterValue="true"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_2N_MODE_EN" altera:parameterValue="true"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_GPIO_IO_STD_TYPE" altera:parameterValue="LVCMOS"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_CS_VREF" altera:parameterValue="95"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TRAS_NS" altera:parameterValue="32.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="ADV_CAL_ENABLE_REQ" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_CK_SLEW_RATE" altera:parameterValue="FASTEST"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="ADV_CAL_ENABLE_MARGIN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_FINE_GRANULARITY_REFRESH_MODE" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="ADV_CAL_INIT_MEM" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_MAINBAND_ACCESS_MODE" altera:parameterValue="NOC"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TWTR_S_NS" altera:parameterValue="2.5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_CWL_CYC" altera:parameterValue="26.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="JEDEC_OVERRIDE_TABLE_PARAM_NAME" altera:parameterValue=""></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_ODT_DQ_X_NON_TGT_WR" altera:parameterValue="off"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_TG_PROGRAM" altera:parameterValue="MEDIUM"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_CS_SLEW_RATE" altera:parameterValue="FASTEST"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_HDL_FORMAT" altera:parameterValue="VERILOG"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TPPD_CYC" altera:parameterValue="2.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TRAS_MIN_NS" altera:parameterValue="32.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_DQS_IO_STD_TYPE" altera:parameterValue="DF_POD"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_CA_VREF" altera:parameterValue="55"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_CK_TX_EQUALIZATION" altera:parameterValue="OFF"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TREFSBRD_NS" altera:parameterValue="30.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TWR_NS" altera:parameterValue="30.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_VREF_CA_X_CS_VALUE" altera:parameterValue="50.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TXP_NS" altera:parameterValue="7.5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_DM_EN" altera:parameterValue="true"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="HPS_EMIF_RZQ_SHARING" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TPD_MAX_NS" altera:parameterValue="19500.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TCSH_SREXIT_NS" altera:parameterValue="13.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="ANALOG_PARAM_DERIVATION_PARAM_NAME" altera:parameterValue=""></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_SCRAMBLER_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TRFC1_NS" altera:parameterValue="295.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TPD_NS" altera:parameterValue="7.5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="ADV_CAL_ENABLE_WR_DFE" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TREFISB_NS" altera:parameterValue="487.5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TPRPDEN_CYC" altera:parameterValue="2.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_SIDEBAND_ACCESS_MODE" altera:parameterValue="NOC"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="DIAG_HMC_ADDR_SWAP_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TMRR_P_NS" altera:parameterValue="5.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TCSL_NS" altera:parameterValue="10.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_ODT_CA_X_CK" altera:parameterValue="6"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_VREF_CA_X_CA_VALUE" altera:parameterValue="70.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_SPEEDBIN" altera:parameterValue="5600BN"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_GEN_SIM" altera:parameterValue="true"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="TURNAROUND_W2W_DIFFCS_CYC" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_USER_PLL_REFCLK_FREQ_MHZ" altera:parameterValue="100.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_ODT_CA_X_CS" altera:parameterValue="6"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TREFI1_NS" altera:parameterValue="3900.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TMRR_NS" altera:parameterValue="14.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_AC_TX_EQUALIZATION" altera:parameterValue="OFF"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_ECC_INLINE_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TDQSS_CYC" altera:parameterValue="0.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_PMON_CH1_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_AC_SLEW_RATE" altera:parameterValue="FASTEST"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_R_S_AC_OUTPUT_OHM" altera:parameterValue="SERIES_34_OHM_CAL"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_PLACEMENT_EN" altera:parameterValue="true"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_OPERATING_SPEEDBIN" altera:parameterValue="3200C"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TCPDED_CYC" altera:parameterValue="8.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TDQSS_MIN_CYC" altera:parameterValue="-0.375"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TCKLCS_CYC" altera:parameterValue="9.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_DQ_SLEW_RATE" altera:parameterValue="FASTEST"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_ALL_STRB_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_MAINBAND_ACCESS_MODE_AUTOSET_EN" altera:parameterValue="true"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="DIAG_FORCE_SLIM_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_USER_PLL_OUTPUT_FREQ_MHZ" altera:parameterValue="440.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="TURNAROUND_W2R_SAMECS_CYC" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TRAS_MAX_NS" altera:parameterValue="19500.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="TURNAROUND_R2R_DIFFCS_CYC" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_REFCLK_ADVANCED_SELECT_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="TURNAROUND_R2R_SAMECS_CYC" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TCCD_L_WR2_NS" altera:parameterValue="10.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_TG_CSR_ACCESS_MODE" altera:parameterValue="JTAG"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_VREF_DQ_X_VALUE" altera:parameterValue="74.5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_R_S_CS_OUTPUT_OHM" altera:parameterValue="SERIES_34_OHM_CAL"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_AC_OUTPUT_IO_STD_TYPE" altera:parameterValue="POD"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_ODT_DQ_X_RON" altera:parameterValue="7"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="ADV_CAL_ENABLE_WEQ" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_R_T_DQ_INPUT_OHM" altera:parameterValue="RT_60_OHM_CAL"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TMRD_NS" altera:parameterValue="14.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_GEN_CDC" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TFAW_NS" altera:parameterValue="25.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TCCD_L_WR_NS" altera:parameterValue="20.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_CHANNEL_ECC_DQ_WIDTH" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TCSH_SREXIT_MAX_NS" altera:parameterValue="30.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TMRW_NS" altera:parameterValue="5.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_BG_ROTATE_EN" altera:parameterValue="2"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_WR_POSTAMBLE_MODE" altera:parameterValue="0.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TACTPDEN_CYC" altera:parameterValue="2.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_OPERATING_FREQ_MHZ_AUTOSET_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TWPRE_EN_CYC" altera:parameterValue="1.5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="DIAG_EXTRA_PARAMETERS" altera:parameterValue=""></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_DQ_IO_STD_TYPE" altera:parameterValue="POD"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="TURNAROUND_W2R_DIFFCS_CYC" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TRTP_NS" altera:parameterValue="7.5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_PERFORMANCE_PROFILE" altera:parameterValue="SEQ"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="DEBUG_PRINT_LEVEL" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_REFCLK_FREQ_MHZ" altera:parameterValue="100.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_ODT_DQ_X_TGT_WR" altera:parameterValue="5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_CL_CYC" altera:parameterValue="28.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TCSH_SREXIT_MIN_NS" altera:parameterValue="13.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TRRD_S_CYC" altera:parameterValue="8.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CTRL_ECC_AUTOCORRECT_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TCKSRX_NS" altera:parameterValue="5.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="ADV_CAL_ENABLE_RD_DFE" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TWTR_L_NS" altera:parameterValue="10.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_CK_OUTPUT_IO_STD_TYPE" altera:parameterValue="DF_POD"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_DQ_TX_EQUALIZATION" altera:parameterValue="OFF"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TRP_NS" altera:parameterValue="17.5"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TZQCAL_NS" altera:parameterValue="1000.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TDLLK_NS" altera:parameterValue="640.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_CHANNEL_DATA_DQ_WIDTH" altera:parameterValue="32"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_SWIZZLE_MAP" altera:parameterValue="BYTE_SWIZZLE_CH0=1 0 X X 2 3 X X;PIN_SWIZZLE_CH0_DQS1=14 12 8 10 15 11 9 13;PIN_SWIZZLE_CH0_DQS0=0 6 2 4 1 7 3 5;PIN_SWIZZLE_CH0_DQS2=22 16 18 20 19 23 17 21;PIN_SWIZZLE_CH0_DQS3=30 24 26 28 31 27 29 25;"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="DEBUG_TOOLS_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_DFE_X_TAP_1" altera:parameterValue="n1"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_CS_OUTPUT_IO_STD_TYPE" altera:parameterValue="POD"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TREFPDEN_CYC" altera:parameterValue="2.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_DFE_X_TAP_2" altera:parameterValue="n1"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_REFCLK_IO_STD_TYPE" altera:parameterValue="TRUE_DIFF"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_R_T_REFCLK_INPUT_OHM" altera:parameterValue="RT_DIFF"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_DFE_X_TAP_3" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EMIF_INST_NAME" altera:parameterValue="emif_0_ddr5comp"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_DFE_X_TAP_4" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_DFE_X_TAP_1" altera:parameterValue="n9"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="IS_HPS" altera:parameterValue="true"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_ODT_CA_X_CA" altera:parameterValue="6"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_DFE_X_TAP_2" altera:parameterValue="n3"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TREFI2_NS" altera:parameterValue="1950.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="EX_DESIGN_PMON_CH0_EN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_DFE_X_TAP_3" altera:parameterValue="n1"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="TURNAROUND_R2W_DIFFCS_CYC" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_DFE_X_TAP_4" altera:parameterValue="0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PHY_TERM_X_R_T_GPIO_INPUT_OHM" altera:parameterValue="RT_OFF"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TZQLAT_NS" altera:parameterValue="30.0"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_TDQSCK_MAX_CYC" altera:parameterValue="0.32501"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="MEM_ODT_DQ_X_NON_TGT_RD" altera:parameterValue="off"></altera:altera_ecc_parameter>
+      </altera:altera_ecc_module_parameters_mapping>
+      <altera:altera_ecc_module_parameters_mapping altera:subModule="refclk_bridge" altera:version="1.0" altera:kind="qsys_interface_bridge">
+        <altera:altera_ecc_parameter altera:parameterName="INTERFACES" altera:parameterValue="refclk_in        clock    sink,refclk_out       clock    source,refclk_in_gpio   conduit  end,refclk_out_gpio  conduit  start"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CONNECTIONS" altera:parameterValue="refclk_in        refclk_in_gpio,refclk_out_gpio  refclk_out"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="CUSTOM_ELABORATION_COMMANDS" altera:parameterValue=""></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PORTS" altera:parameterValue="refclk_in        refclk_in         clk      input    1,refclk_out       refclk_out        clk      output   1,refclk_in_gpio   refclk_in_gpio    export   output   1,refclk_out_gpio  refclk_out_gpio   export   input    1"></altera:altera_ecc_parameter>
+      </altera:altera_ecc_module_parameters_mapping>
+      <altera:altera_ecc_module_parameters_mapping altera:subModule="refclk_gpio" altera:version="23.0.0" altera:kind="altera_gpio">
+        <altera:altera_ecc_parameter altera:parameterName="EXT_DRIVER_PARAM" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="GENERATE_SDC_FILE" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_pseudo_diff" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_io_reg_mode" altera:parameterValue="none"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="IP_MIGRATE_PORT_MAP_FILE" altera:parameterValue="altddio_bidir_port_map.csv"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="ALWAYS_GENERATE_QSYS_EXAMPLE_DESIGN" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="SIZE" altera:parameterValue="1"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_use_puen" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="PIN_TYPE_GUI" altera:parameterValue="Input"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_diff_buff" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_separate_io_clks" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_hr_logic" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_ddio_with_delay" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_enable_cke" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_areset_mode" altera:parameterValue="None"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_enable_termination_ports" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_bus_hold" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_use_oe" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_sreset_mode" altera:parameterValue="None"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_enable_migratable_port_names" altera:parameterValue="false"></altera:altera_ecc_parameter>
+        <altera:altera_ecc_parameter altera:parameterName="gui_open_drain" altera:parameterValue="false"></altera:altera_ecc_parameter>
+      </altera:altera_ecc_module_parameters_mapping>
+    </altera:altera_ecc_parameter_mappings>
+    <ipxact:components>
+      <ipxact:component>
+        <ipxact:vendor>Altera Corporation</ipxact:vendor>
+        <ipxact:library>addressAndMemoryMap</ipxact:library>
+        <ipxact:name>addressAndMemoryMap</ipxact:name>
+        <ipxact:version>1.0</ipxact:version>
+        <ipxact:busInterfaces>
+          <ipxact:busInterface>
+            <ipxact:name>emif_0_ddr5comp.s0_noc_axi4noc_hps</ipxact:name>
+            <ipxact:busType vendor="altera" library="altera" name="hps_axi4noc" version="26.3"></ipxact:busType>
+            <ipxact:slave></ipxact:slave>
+          </ipxact:busInterface>
+        </ipxact:busInterfaces>
+        <ipxact:addressSpaces></ipxact:addressSpaces>
+        <ipxact:memoryMaps></ipxact:memoryMaps>
+      </ipxact:component>
+    </ipxact:components>
+    <altera:altera_has_warnings>false</altera:altera_has_warnings>
+    <altera:altera_has_errors>false</altera:altera_has_errors>
+  </ipxact:vendorExtensions>
+</ipxact:component>

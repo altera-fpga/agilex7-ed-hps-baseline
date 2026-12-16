@@ -14,13 +14,13 @@ Altera and sold by Altera or its authorized distributors.-->
   <ipxact:vendor>Altera Corporation</ipxact:vendor>
   <ipxact:library>subsys_sgmii</ipxact:library>
   <ipxact:name>subsys_sgmii</ipxact:name>
-  <ipxact:version>26.3</ipxact:version>
+  <ipxact:version>26.3.1</ipxact:version>
   <ipxact:componentInstances></ipxact:componentInstances>
   <ipxact:vendorExtensions>
     <altera:catalog_card_info>
       <altera:name>$${FILENAME}</altera:name>
       <altera:displayName>$${FILENAME}</altera:displayName>
-      <altera:version>26.3.0</altera:version>
+      <altera:version>26.3.1</altera:version>
       <altera:description></altera:description>
       <altera:tags></altera:tags>
       <altera:categories>Systems</altera:categories>
@@ -940,6 +940,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;altera_hps_emac_interface_splitter&lt;/className&gt;
         &lt;version&gt;19.2.3&lt;/version&gt;
         &lt;displayName&gt;HPS Emac Interface Splitter IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -2762,8 +2763,9 @@ Altera and sold by Altera or its authorized distributors.-->
     &lt;/boundary&gt;
     &lt;originalModuleInfo&gt;
         &lt;className&gt;altera_eth_tse&lt;/className&gt;
-        &lt;version&gt;25.0.0&lt;/version&gt;
+        &lt;version&gt;25.1.0&lt;/version&gt;
         &lt;displayName&gt;Triple-Speed Ethernet IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -4445,40 +4447,6 @@ Altera and sold by Altera or its authorized distributors.-->
                         &lt;/entry&gt;
                     &lt;/parameterValueMap&gt;
                 &lt;/parameters&gt;
-                &lt;cmsisInfo&gt;
-                    &lt;cmsisSrcFileContents&gt;&amp;lt;?xml version="1.0" ?&amp;gt;
-&amp;lt;device schemaVersion="1.1" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd"&amp;gt;
-  &amp;lt;peripherals&amp;gt;
-    &amp;lt;peripheral&amp;gt;
-      &amp;lt;baseAddress&amp;gt;0x00000000&amp;lt;/baseAddress&amp;gt;
-      &amp;lt;name&amp;gt;altera_gmii_to_sgmii_adapter&amp;lt;/name&amp;gt;
-      &amp;lt;description&amp;gt;altera_gmii_to_sgmii_adapter&amp;lt;/description&amp;gt;
-      &amp;lt;registers&amp;gt;
-        &amp;lt;register&amp;gt;
-          &amp;lt;access&amp;gt;read-write&amp;lt;/access&amp;gt;
-          &amp;lt;addressOffset&amp;gt;0&amp;lt;/addressOffset&amp;gt;
-          &amp;lt;displayName&amp;gt;ctrl&amp;lt;/displayName&amp;gt;
-          &amp;lt;name&amp;gt;control&amp;lt;/name&amp;gt;
-          &amp;lt;resetMask&amp;gt;0xffffffff&amp;lt;/resetMask&amp;gt;
-          &amp;lt;resetValue&amp;gt;0x00000000&amp;lt;/resetValue&amp;gt;
-          &amp;lt;size&amp;gt;32&amp;lt;/size&amp;gt;
-          &amp;lt;fields&amp;gt;
-            &amp;lt;field&amp;gt;
-              &amp;lt;access&amp;gt;read-write&amp;lt;/access&amp;gt;
-              &amp;lt;bitRange&amp;gt;[0:0]&amp;lt;/bitRange&amp;gt;
-              &amp;lt;description&amp;gt;Transmit data path disable bit. This feld disables the transmit data path of the adapter core. It acts as sofware reset to all transmit sequential logic in the adapter core.&amp;lt;/description&amp;gt;
-              &amp;lt;modifiedWriteValues&amp;gt;modify&amp;lt;/modifiedWriteValues&amp;gt;
-              &amp;lt;name&amp;gt;tx_disable&amp;lt;/name&amp;gt;
-            &amp;lt;/field&amp;gt;
-          &amp;lt;/fields&amp;gt;
-        &amp;lt;/register&amp;gt;
-      &amp;lt;/registers&amp;gt;
-    &amp;lt;/peripheral&amp;gt;
-  &amp;lt;/peripherals&amp;gt;
-&amp;lt;/device&amp;gt;&lt;/cmsisSrcFileContents&gt;
-                    &lt;addressGroup&gt;&lt;/addressGroup&gt;
-                    &lt;cmsisVars/&gt;
-                &lt;/cmsisInfo&gt;
             &lt;/interface&gt;
             &lt;interface&gt;
                 &lt;name&gt;hps_gmii&lt;/name&gt;
@@ -4994,6 +4962,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;altera_gmii_to_sgmii_adapter&lt;/className&gt;
         &lt;version&gt;19.2.4&lt;/version&gt;
         &lt;displayName&gt;HPS GMII to TSE 1000BASE-X/SGMII PCS Bridge IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -6131,6 +6100,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;altera_clock_bridge&lt;/className&gt;
         &lt;version&gt;19.2.0&lt;/version&gt;
         &lt;displayName&gt;Clock Bridge IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -7029,6 +6999,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;altera_avalon_mm_bridge&lt;/className&gt;
         &lt;version&gt;20.1.0&lt;/version&gt;
         &lt;displayName&gt;Avalon Memory Mapped Pipeline Bridge IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -8020,6 +7991,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;altera_clock_bridge&lt;/className&gt;
         &lt;version&gt;19.2.0&lt;/version&gt;
         &lt;displayName&gt;Clock Bridge IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -8614,133 +8586,6 @@ Altera and sold by Altera or its authorized distributors.-->
                         &lt;/entry&gt;
                     &lt;/parameterValueMap&gt;
                 &lt;/parameters&gt;
-                &lt;cmsisInfo&gt;
-                    &lt;cmsisSrcFileContents&gt;&amp;lt;?xml version="1.0" encoding="utf-8"?&amp;gt;    
-&amp;lt;device schemaVersion="1.1" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd" &amp;gt;
-  &amp;lt;peripherals&amp;gt;
-   &amp;lt;peripheral&amp;gt;
-      &amp;lt;name&amp;gt;altera_avalon_pio&amp;lt;/name&amp;gt;&amp;lt;baseAddress&amp;gt;0x00000000&amp;lt;/baseAddress&amp;gt; 
-      &amp;lt;addressBlock&amp;gt;
-        &amp;lt;offset&amp;gt;0x0&amp;lt;/offset&amp;gt;
-        &amp;lt;size&amp;gt;32&amp;lt;/size&amp;gt;
-        &amp;lt;usage&amp;gt;registers&amp;lt;/usage&amp;gt;
-      &amp;lt;/addressBlock&amp;gt;
-      &amp;lt;registers&amp;gt;
-        &amp;lt;register&amp;gt;     
-         &amp;lt;name&amp;gt;DATA&amp;lt;/name&amp;gt;  
-         &amp;lt;displayName&amp;gt;Data&amp;lt;/displayName&amp;gt;
-         &amp;lt;description&amp;gt;Reading from data returns the value present at the input ports. If the PIO core hardware is configured in output-only mode, reading from data returns an undefined value. Writing to data stores the value to a register that drives the output ports. If the PIO core hardware is configured in input-only mode, writing to data has no effect. If the PIO core hardware is in bidirectional mode, the registered value appears on an output port only when the corresponding bit in the direction register is set to 1 (output).&amp;lt;/description&amp;gt;
-         &amp;lt;addressOffset&amp;gt;0x0&amp;lt;/addressOffset&amp;gt;
-         &amp;lt;size&amp;gt;32&amp;lt;/size&amp;gt;
-         &amp;lt;access&amp;gt;read-write&amp;lt;/access&amp;gt;
-         &amp;lt;resetValue&amp;gt;0x0&amp;lt;/resetValue&amp;gt;
-         &amp;lt;resetMask&amp;gt;0xffffffff&amp;lt;/resetMask&amp;gt; 
-         &amp;lt;fields&amp;gt;
-           &amp;lt;field&amp;gt;&amp;lt;name&amp;gt;data&amp;lt;/name&amp;gt;
-           &amp;lt;description&amp;gt;Reads: Data value currently on PIO inputs. Writes: New value to drive on PIO outputs.&amp;lt;/description&amp;gt;
-            &amp;lt;bitOffset&amp;gt;0x0&amp;lt;/bitOffset&amp;gt;
-            &amp;lt;bitWidth&amp;gt;32&amp;lt;/bitWidth&amp;gt;
-            &amp;lt;access&amp;gt;read-write&amp;lt;/access&amp;gt;
-        &amp;lt;/field&amp;gt;
-       &amp;lt;/fields&amp;gt;
-     &amp;lt;/register&amp;gt; 
-        &amp;lt;register&amp;gt;     
-         &amp;lt;name&amp;gt;DIRECTION&amp;lt;/name&amp;gt;  
-         &amp;lt;displayName&amp;gt;Direction&amp;lt;/displayName&amp;gt;
-         &amp;lt;description&amp;gt;The direction register controls the data direction for each PIO port, assuming the port is bidirectional. When bit n in direction is set to 1, port n drives out the value in the corresponding bit of the data register The direction register only exists when the PIO core hardware is configured in bidirectional mode. The mode (input, output, or bidirectional) is specified at system generation time, and cannot be changed at runtime. In input-only or output-only mode, the direction register does not exist. In this case, reading direction returns an undefined value, writing direction has no effect. After reset, all bits of direction are 0, so that all bidirectional I/O ports are configured as inputs. If those PIO ports are connected to device pins, the pins are held in a high-impedance state. In bi-directional mode, to change the direction of the PIO port, reprogram the direction register.&amp;lt;/description&amp;gt;
-         &amp;lt;addressOffset&amp;gt;0x4&amp;lt;/addressOffset&amp;gt;
-         &amp;lt;size&amp;gt;32&amp;lt;/size&amp;gt;
-         &amp;lt;access&amp;gt;read-write&amp;lt;/access&amp;gt;
-         &amp;lt;resetValue&amp;gt;0x0&amp;lt;/resetValue&amp;gt;
-         &amp;lt;resetMask&amp;gt;0xffffffff&amp;lt;/resetMask&amp;gt; 
-         &amp;lt;fields&amp;gt;
-           &amp;lt;field&amp;gt;&amp;lt;name&amp;gt;direction&amp;lt;/name&amp;gt;
-            &amp;lt;description&amp;gt;Individual direction control for each I/O port. A value of 0 sets the direction to input; 1 sets the direction to output.&amp;lt;/description&amp;gt;
-            &amp;lt;bitOffset&amp;gt;0x0&amp;lt;/bitOffset&amp;gt;
-            &amp;lt;bitWidth&amp;gt;32&amp;lt;/bitWidth&amp;gt;
-            &amp;lt;access&amp;gt;read-write&amp;lt;/access&amp;gt;
-        &amp;lt;/field&amp;gt;
-       &amp;lt;/fields&amp;gt;
-     &amp;lt;/register&amp;gt; 
-        &amp;lt;register&amp;gt;     
-         &amp;lt;name&amp;gt;IRQ_MASK&amp;lt;/name&amp;gt;  
-         &amp;lt;displayName&amp;gt;Interrupt mask&amp;lt;/displayName&amp;gt;
-         &amp;lt;description&amp;gt;Setting a bit in the interruptmask register to 1 enables interrupts for the corresponding PIO input port. Interrupt behavior depends on the hardware configuration of the PIO core. The interruptmask register only exists when the hardware is configured to generate IRQs. If the core cannot generate IRQs, reading interruptmask returns an undefined value, and writing to interruptmask has no effect. After reset, all bits of interruptmask are zero, so that interrupts are disabled for all PIO ports.&amp;lt;/description&amp;gt;
-         &amp;lt;addressOffset&amp;gt;0x8&amp;lt;/addressOffset&amp;gt;
-         &amp;lt;size&amp;gt;32&amp;lt;/size&amp;gt;
-         &amp;lt;access&amp;gt;read-write&amp;lt;/access&amp;gt;
-         &amp;lt;resetValue&amp;gt;0x0&amp;lt;/resetValue&amp;gt;
-         &amp;lt;resetMask&amp;gt;0xffffffff&amp;lt;/resetMask&amp;gt; 
-         &amp;lt;fields&amp;gt;
-           &amp;lt;field&amp;gt;&amp;lt;name&amp;gt;interruptmask&amp;lt;/name&amp;gt;
-            &amp;lt;description&amp;gt;IRQ enable/disable for each input port. Setting a bit to 1 enables interrupts for the corresponding port.&amp;lt;/description&amp;gt;
-            &amp;lt;bitOffset&amp;gt;0x0&amp;lt;/bitOffset&amp;gt;
-            &amp;lt;bitWidth&amp;gt;32&amp;lt;/bitWidth&amp;gt;
-            &amp;lt;access&amp;gt;read-write&amp;lt;/access&amp;gt;
-        &amp;lt;/field&amp;gt;
-       &amp;lt;/fields&amp;gt;
-     &amp;lt;/register&amp;gt; 
-        &amp;lt;register&amp;gt;     
-         &amp;lt;name&amp;gt;EDGE_CAP&amp;lt;/name&amp;gt;  
-         &amp;lt;displayName&amp;gt;Edge capture&amp;lt;/displayName&amp;gt;
-         &amp;lt;description&amp;gt;Bit n in the edgecapture register is set to 1 whenever an edge is detected on input port n. An Avalon-MM master peripheral can read the edgecapture register to determine if an edge has occurred on any of the PIO input ports. If the option Enable bit-clearing for edge capture register is turned off, writing any value to the edgecapture register clears all bits in the register. Otherwise, writing a 1 to a particular bit in the register clears only that bit. The type of edge(s) to detect is fixed in hardware at system generation time. The edgecapture register only exists when the hardware is configured to capture edges. If the core is not configured to capture edges, reading from edgecapture returns an undefined value, and writing to edgecapture has no effect.&amp;lt;/description&amp;gt;
-         &amp;lt;addressOffset&amp;gt;0xc&amp;lt;/addressOffset&amp;gt;
-         &amp;lt;size&amp;gt;32&amp;lt;/size&amp;gt;
-         &amp;lt;access&amp;gt;read-write&amp;lt;/access&amp;gt;
-         &amp;lt;resetValue&amp;gt;0x0&amp;lt;/resetValue&amp;gt;
-         &amp;lt;resetMask&amp;gt;0xffffffff&amp;lt;/resetMask&amp;gt; 
-         &amp;lt;fields&amp;gt;
-           &amp;lt;field&amp;gt;&amp;lt;name&amp;gt;edgecapture&amp;lt;/name&amp;gt;
-            &amp;lt;description&amp;gt;Edge detection for each input port.&amp;lt;/description&amp;gt;
-            &amp;lt;bitOffset&amp;gt;0x0&amp;lt;/bitOffset&amp;gt;
-            &amp;lt;bitWidth&amp;gt;32&amp;lt;/bitWidth&amp;gt;
-            &amp;lt;access&amp;gt;read-write&amp;lt;/access&amp;gt;
-        &amp;lt;/field&amp;gt;
-       &amp;lt;/fields&amp;gt;
-     &amp;lt;/register&amp;gt; 
-        &amp;lt;register&amp;gt;
-         &amp;lt;name&amp;gt;SET_BIT&amp;lt;/name&amp;gt;  
-         &amp;lt;displayName&amp;gt;Outset&amp;lt;/displayName&amp;gt;
-         &amp;lt;description&amp;gt;You can use the outset register to set individual bits of the output port. For example, to set bit 6 of the output port, write 0x40 to the outset register. This register is only present when the option Enable individual bit set/clear output register is turned on.&amp;lt;/description&amp;gt;
-         &amp;lt;addressOffset&amp;gt;0x10&amp;lt;/addressOffset&amp;gt;
-         &amp;lt;size&amp;gt;32&amp;lt;/size&amp;gt;
-         &amp;lt;access&amp;gt;write-only&amp;lt;/access&amp;gt;
-         &amp;lt;resetValue&amp;gt;0x0&amp;lt;/resetValue&amp;gt;
-         &amp;lt;resetMask&amp;gt;0xffffffff&amp;lt;/resetMask&amp;gt; 
-         &amp;lt;fields&amp;gt;
-           &amp;lt;field&amp;gt;&amp;lt;name&amp;gt;outset&amp;lt;/name&amp;gt;
-            &amp;lt;description&amp;gt;Specifies which bit of the output port to set.&amp;lt;/description&amp;gt;
-            &amp;lt;bitOffset&amp;gt;0x0&amp;lt;/bitOffset&amp;gt;
-            &amp;lt;bitWidth&amp;gt;32&amp;lt;/bitWidth&amp;gt;
-            &amp;lt;access&amp;gt;write-only&amp;lt;/access&amp;gt;
-        &amp;lt;/field&amp;gt;
-       &amp;lt;/fields&amp;gt;
-     &amp;lt;/register&amp;gt; 
-        &amp;lt;register&amp;gt;     
-         &amp;lt;name&amp;gt;CLEAR_BITS&amp;lt;/name&amp;gt;  
-         &amp;lt;displayName&amp;gt;Outclear&amp;lt;/displayName&amp;gt;
-         &amp;lt;description&amp;gt;You can use the outclear register to clear individual bits of the output port. For example, writing 0x08 to the outclear register clears bit 3 of the output port. This register is only present when the option Enable individual bit set/clear output register is turned on.&amp;lt;/description&amp;gt;
-         &amp;lt;addressOffset&amp;gt;0x14&amp;lt;/addressOffset&amp;gt;
-         &amp;lt;size&amp;gt;32&amp;lt;/size&amp;gt;
-         &amp;lt;access&amp;gt;write-only&amp;lt;/access&amp;gt;
-         &amp;lt;resetValue&amp;gt;0x0&amp;lt;/resetValue&amp;gt;
-         &amp;lt;resetMask&amp;gt;0xffffffff&amp;lt;/resetMask&amp;gt; 
-         &amp;lt;fields&amp;gt;
-           &amp;lt;field&amp;gt;&amp;lt;name&amp;gt;outclear&amp;lt;/name&amp;gt;
-            &amp;lt;description&amp;gt;Specifies which output bit to clear.&amp;lt;/description&amp;gt;
-            &amp;lt;bitOffset&amp;gt;0x0&amp;lt;/bitOffset&amp;gt;
-            &amp;lt;bitWidth&amp;gt;32&amp;lt;/bitWidth&amp;gt;
-            &amp;lt;access&amp;gt;write-only&amp;lt;/access&amp;gt;
-        &amp;lt;/field&amp;gt;
-       &amp;lt;/fields&amp;gt;
-     &amp;lt;/register&amp;gt;            
-    &amp;lt;/registers&amp;gt;
-   &amp;lt;/peripheral&amp;gt;
-  &amp;lt;/peripherals&amp;gt;
-&amp;lt;/device&amp;gt; &lt;/cmsisSrcFileContents&gt;
-                    &lt;addressGroup&gt;&lt;/addressGroup&gt;
-                    &lt;cmsisVars/&gt;
-                &lt;/cmsisInfo&gt;
             &lt;/interface&gt;
             &lt;interface&gt;
                 &lt;name&gt;external_connection&lt;/name&gt;
@@ -8781,6 +8626,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;altera_avalon_pio&lt;/className&gt;
         &lt;version&gt;19.2.4&lt;/version&gt;
         &lt;displayName&gt;PIO (Parallel I/O) IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -9661,6 +9507,7 @@ Altera and sold by Altera or its authorized distributors.-->
         &lt;className&gt;altera_reset_bridge&lt;/className&gt;
         &lt;version&gt;19.2.0&lt;/version&gt;
         &lt;displayName&gt;Reset Bridge IP&lt;/displayName&gt;
+        &lt;comment&gt;&lt;/comment&gt;
     &lt;/originalModuleInfo&gt;
     &lt;systemInfoParameterDescriptors&gt;
         &lt;descriptors&gt;
@@ -10054,19 +9901,19 @@ Altera and sold by Altera or its authorized distributors.-->
         <ipxact:busInterfaces>
           <ipxact:busInterface>
             <ipxact:name>gmii_sgmii_adapter_0.avalon_slave</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="avalon" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>eth_tse_0.control_port</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="avalon" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>sgmii_debug_status_pio.s1</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="avalon" version="26.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
             <ipxact:name>sgmii_csr.m0</ipxact:name>
-            <ipxact:busType vendor="intel" library="intel" name="avalon" version="26.3"></ipxact:busType>
+            <ipxact:busType vendor="altera" library="altera" name="avalon" version="26.3"></ipxact:busType>
             <ipxact:master>
               <ipxact:addressSpaceRef addressSpaceRef="sgmii_csr.m0">
                 <ipxact:baseAddress>0x0040</ipxact:baseAddress>
